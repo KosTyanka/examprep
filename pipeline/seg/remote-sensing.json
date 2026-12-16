@@ -1,0 +1,846 @@
+{
+ "id": "remote-sensing",
+ "title": "Дистанционное зондирование Земли",
+ "structure": "tickets",
+ "exclude": [
+  {
+   "from": 0,
+   "to": 0,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 44,
+   "to": 44,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 80,
+   "to": 80,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 113,
+   "to": 113,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 149,
+   "to": 149,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 175,
+   "to": 175,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 210,
+   "to": 210,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 244,
+   "to": 244,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 277,
+   "to": 277,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 311,
+   "to": 311,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 340,
+   "to": 340,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 374,
+   "to": 374,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 407,
+   "to": 407,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 445,
+   "to": 445,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 472,
+   "to": 472,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 497,
+   "to": 497,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 526,
+   "to": 526,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 553,
+   "to": 553,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 579,
+   "to": 579,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 610,
+   "to": 610,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 635,
+   "to": 635,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 655,
+   "to": 655,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 679,
+   "to": 679,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 705,
+   "to": 705,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 729,
+   "to": 729,
+   "kind": "marker",
+   "reason": "ticket marker"
+  }
+ ],
+ "questions": [
+  {
+   "ticket": 1,
+   "n": 1,
+   "title": "Понятие, сущность и основные особенности дистанционного зондирования Земли.",
+   "start": 1,
+   "end": 20,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 2,
+   "title": "Особенности круговых и эллиптических орбит спутников.",
+   "start": 21,
+   "end": 32,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 3,
+   "title": "Наклонение орбиты спутника и его значение.",
+   "start": 33,
+   "end": 43,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 1,
+   "title": "Геостационарные спутники: высота орбиты, особенности движения и принцип неподвижности относительно поверхности Земли.",
+   "start": 45,
+   "end": 58,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 2,
+   "title": "Период обращения спутников ДЗЗ вокруг Земли.",
+   "start": 59,
+   "end": 66,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 3,
+   "title": "Солнечно-синхронная орбита и значение постоянного времени съемки.",
+   "start": 67,
+   "end": 79,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 1,
+   "title": "Влияние облачности на получение космических снимков в видимом диапазоне.",
+   "start": 81,
+   "end": 95,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 2,
+   "title": "Окна прозрачности атмосферы и их значение для дистанционного зондирования.",
+   "start": 96,
+   "end": 103,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 3,
+   "title": "Рассеяние солнечного света в атмосфере, причины голубого цвета неба.",
+   "start": 104,
+   "end": 112,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 1,
+   "title": "Влияние атмосферной дымки на качество и четкость космических снимков.",
+   "start": 114,
+   "end": 127,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 2,
+   "title": "Космический снимок, его особенности и отличие от обычной фотографии.",
+   "start": 128,
+   "end": 139,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 3,
+   "title": "Природная и техническая генерализация космических снимков.",
+   "start": 140,
+   "end": 148,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 1,
+   "title": "Классификация космических снимков по масштабу.",
+   "start": 150,
+   "end": 157,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 2,
+   "title": "Обзорность космических снимков и их подразделение на глобальные, региональные и локальные.",
+   "start": 158,
+   "end": 164,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 3,
+   "title": "Пространственное разрешение космических снимков и его характеристика.",
+   "start": 165,
+   "end": 174,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 1,
+   "title": "Примеры космических снимков среднего и сверхвысокого пространственного разрешения.",
+   "start": 176,
+   "end": 188,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 2,
+   "title": "Детальность космического снимка и факторы, определяющие ее.",
+   "start": 189,
+   "end": 197,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 3,
+   "title": "Периодичность космической съемки и ее значение для мониторинга природных объектов.",
+   "start": 198,
+   "end": 209,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 1,
+   "title": "Основные группы космических снимков по диапазону электромагнитного спектра",
+   "start": 211,
+   "end": 220,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 2,
+   "title": "Видимый диапазон электромагнитного спектра и его цветовая структура",
+   "start": 221,
+   "end": 232,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 3,
+   "title": "Отличия черно-белых и цветных космических снимков",
+   "start": 233,
+   "end": 243,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 1,
+   "title": "Получение цветных синтезированных изображений на основе нескольких спектральных каналов",
+   "start": 245,
+   "end": 256,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 2,
+   "title": "Отличия сканерной съемки от традиционной фотоаппаратной съемки",
+   "start": 257,
+   "end": 265,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 3,
+   "title": "ПЗС-матрицы и линейные приемники, их роль в формировании космических снимков",
+   "start": 266,
+   "end": 276,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 1,
+   "title": "Тепловая инфракрасная съемка, регистрируемые характеристики объектов и возможности ночной съемки",
+   "start": 278,
+   "end": 288,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 2,
+   "title": "Радиолокационная съемка и ее преимущества перед оптической съемкой",
+   "start": 289,
+   "end": 299,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 3,
+   "title": "Особенности радиолокационной съемки в условиях облачности и осадков",
+   "start": 300,
+   "end": 310,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 1,
+   "title": "Лидар (LIDAR), принцип работы и используемый источник света",
+   "start": 312,
+   "end": 322,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 2,
+   "title": "Основные свойства лазерного луча",
+   "start": 323,
+   "end": 332,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 3,
+   "title": "Основные компоненты лидарной системы",
+   "start": 333,
+   "end": 339,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 1,
+   "title": "Принцип измерения расстояния до поверхности Земли и объектов с помощью лидара",
+   "start": 341,
+   "end": 352,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 2,
+   "title": "Применение лазерного сканирования при изучении лесов и рельефа",
+   "start": 353,
+   "end": 363,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 3,
+   "title": "Возможности лидарных систем при обнаружении загрязнений воздуха и нефтяных пятен",
+   "start": 364,
+   "end": 373,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 1,
+   "title": "Назначение и особенности метеорологических геостационарных спутников",
+   "start": 375,
+   "end": 385,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 2,
+   "title": "Американская спутниковая система Landsat, история ее развития и основные задачи",
+   "start": 386,
+   "end": 395,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 3,
+   "title": "Пространственное разрешение основных каналов спутников Landsat 7 и Landsat 8",
+   "start": 396,
+   "end": 406,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 1,
+   "title": "Особенности французских спутников серии SPOT и возможности бокового отклонения съемочной камеры",
+   "start": 408,
+   "end": 419,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 2,
+   "title": "Применение данных MODIS со спутников Terra и Aqua",
+   "start": 420,
+   "end": 430,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 3,
+   "title": "Съемочная система Sentinel-2, ее основные характеристики и пространственное разрешение",
+   "start": 431,
+   "end": 444,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 1,
+   "title": "Назначение и основные возможности прибора ASTER на спутнике Terra",
+   "start": 446,
+   "end": 454,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 2,
+   "title": "Казахстанские спутники дистанционного зондирования Земли KazEOSat-1 и KazEOSat-2",
+   "start": 455,
+   "end": 461,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 3,
+   "title": "Пространственное разрешение и основные возможности спутника KazEOSat-1",
+   "start": 462,
+   "end": 471,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 1,
+   "title": "Дешифрирование космических снимков и его основные задачи",
+   "start": 473,
+   "end": 482,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 2,
+   "title": "Прямые дешифровочные признаки объектов и их классификация",
+   "start": 483,
+   "end": 488,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 3,
+   "title": "Косвенные дешифровочные признаки",
+   "start": 489,
+   "end": 496,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 1,
+   "title": "Геометрическая форма объектов как дешифровочный признак природных и антропогенных объектов",
+   "start": 498,
+   "end": 506,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 2,
+   "title": "Фототон космического снимка и градации серого цвета",
+   "start": 507,
+   "end": 515,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 3,
+   "title": "Собственная и падающая тени объектов, их использование при дешифрировании",
+   "start": 516,
+   "end": 525,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 1,
+   "title": "Использование падающей тени для определения формы и высоты объектов",
+   "start": 527,
+   "end": 536,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 2,
+   "title": "Рисунок (текстура) фотоизображения и особенности текстуры лесных массивов",
+   "start": 537,
+   "end": 545,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 3,
+   "title": "Косвенные дешифровочные признаки объектов и их значение",
+   "start": 546,
+   "end": 552,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 1,
+   "title": "Дешифровочные признаки водных объектов: рек и озёр",
+   "start": 554,
+   "end": 564,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 2,
+   "title": "Дешифровочные признаки сельскохозяйственных полей с различной степенью обработки и растительным покровом",
+   "start": 565,
+   "end": 571,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 3,
+   "title": "Дешифровочные признаки автомобильных и железных дорог",
+   "start": 572,
+   "end": 578,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 1,
+   "title": "Назначение системы GPS и определяемые с её помощью координаты",
+   "start": 580,
+   "end": 589,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 2,
+   "title": "Основные сегменты системы GPS",
+   "start": 590,
+   "end": 597,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 3,
+   "title": "Спутниковая группировка GPS и минимальное количество спутников для определения координат и высоты",
+   "start": 598,
+   "end": 609,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 1,
+   "title": "Обычный GPS-навигатор и высокоточные дифференциальные методы позиционирования.",
+   "start": 611,
+   "end": 620,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 2,
+   "title": "Использование GPS-координат при обработке космических снимков в ГИС, в том числе QGIS.",
+   "start": 621,
+   "end": 627,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 3,
+   "title": "Неконтролируемая классификация и классификация с обучением, их основные отличия.",
+   "start": 628,
+   "end": 634,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 1,
+   "title": "Обучающая выборка, эталоны и спектральные сигнатуры при классификации спутниковых снимков.",
+   "start": 636,
+   "end": 643,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 2,
+   "title": "Спектральные особенности зеленой растительности, открытой почвы и водных объектов.",
+   "start": 644,
+   "end": 651,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 3,
+   "title": "Основные этапы автоматизированной обработки спутниковых изображений.",
+   "start": 652,
+   "end": 654,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 1,
+   "title": "Цифровая информационная модель природного объекта в ГИС.",
+   "start": 656,
+   "end": 663,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 2,
+   "title": "Применение искусственных нейронных сетей при классификации сложных и зашумленных данных.",
+   "start": 664,
+   "end": 670,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 3,
+   "title": "Геоинформационное моделирование и прогнозирование стихийных природных явлений, в том числе паводков.",
+   "start": 671,
+   "end": 678,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 1,
+   "title": "Пространственное разрешение космических снимков для обновления топографических карт масштаба 1:100 000.",
+   "start": 680,
+   "end": 687,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 2,
+   "title": "Основные сферы применения ДЗЗ при изучении природных ресурсов: геология, водные ресурсы, леса и экология.",
+   "start": 688,
+   "end": 695,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 3,
+   "title": "Использование космических снимков для контроля лесозаготовок и выявления незаконных вырубок.",
+   "start": 696,
+   "end": 704,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 1,
+   "title": "Дешифровочные признаки аварийных разливов нефти на суше и водной поверхности.",
+   "start": 706,
+   "end": 713,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 2,
+   "title": "Особенности дешифрирования почв и значение косвенных признаков.",
+   "start": 714,
+   "end": 721,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 3,
+   "title": "Влияние содержания гумуса и влажности почвы на ее яркость и фототон в различных спектральных диапазонах.",
+   "start": 722,
+   "end": 728,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 1,
+   "title": "Дешифровочные признаки водной эрозии почв и дефляции песков.",
+   "start": 730,
+   "end": 736,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 2,
+   "title": "Спектральные особенности здоровой растительности, различия хвойных и лиственных лесов, нормализованный разностный вегетационный индекс NDVI и его значения.",
+   "start": 737,
+   "end": 748,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 3,
+   "title": "Дешифрирование сельскохозяйственных угодий, мониторинг полей, лесных и степных пожаров с использованием спектральных каналов Landsat 8.",
+   "start": 749,
+   "end": 758,
+   "section": null,
+   "titleBlock": true
+  }
+ ],
+ "notes": [
+  "No missing ticket markers: all 25 tickets found, 3 questions each (75 total).",
+  "Tickets 1-6 have questions as real ordered-list items; tickets 7-25 have questions as plain paragraphs starting with '1. ', '2. ', '3. ' (titleBlock=true; the numeric prefix is stripped from title).",
+  "Ticket 19 Q2 (blocks 593-595) contains an internal numbered list '1. Космический сегмент / 2. Наземный сегмент / 3. Пользовательский сегмент' as plain paragraphs; kept inside the answer, not treated as questions.",
+  "Tickets 20-23 contain internal ordered lists (steps) inside answers; kept in answers.",
+  "Formulas are plain text (e.g. NDVI at block 744, NBR at block 757, PDS-like formulas); images appear as [IMG] paragraphs and some answers include 'Иллюстрация в интернете' caption/source lines (blocks 20, 32), kept.",
+  "No personal data, preamble or footer found; document starts with 'Билет № 1' and ends with answer content (last block 758)."
+ ],
+ "stats": {
+  "tickets": 25,
+  "questions": 75
+ }
+}

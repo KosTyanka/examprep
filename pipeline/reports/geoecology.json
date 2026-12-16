@@ -1,0 +1,46 @@
+{
+ "id": "geoecology",
+ "structure": "list",
+ "tickets": 0,
+ "questions": 75,
+ "source_blocks": 677,
+ "source_image_refs": 6,
+ "source_table_refs": 12,
+ "excluded_image_refs": 0,
+ "excluded_table_refs": 0,
+ "output_images": 11,
+ "output_unique_image_files": 11,
+ "output_tables": 12,
+ "dropped_placeholder_images": 0,
+ "withheld_third_party_images": 0,
+ "missing_images": [],
+ "demoted_long_headings": 0,
+ "dropped_artifact_lines": [
+  "Геоэкологическое+нормирование+и+экспертиза_[ФИО]_2025(2).pdf",
+  "Геоэкологическое+нормирование+и+экспертиза_[ФИО]_2025(2).pdf"
+ ],
+ "citation_pill_lines": [
+  "ИПС \"Әділет\"+1",
+  "ИПС \"Әділет\"+1"
+ ],
+ "title_leadins_stripped": 0,
+ "title_block_false": 0,
+ "excluded_ranges": [
+  {
+   "from": 0,
+   "to": 1,
+   "kind": "preamble",
+   "reason": "discipline title and 'Всего вопросов: 75'",
+   "text": "Дисциплина «Геоэкологическое нормирование и экспертиза» / Всего вопросов: 75"
+  }
+ ],
+ "empty_answers": [],
+ "chars_total": 117405,
+ "seg_notes": [
+  "Found 75 questions numbered 1..75, matching the declared 75; no gaps or duplicates. No tickets or thematic sections.",
+  "Questions 1-19 are H2 headings; 20-56 are single-item ordered lists (start=20..56); 57-75 are plain paragraphs starting with 'NN. '. Internal H1/H2 headings and nested lists are part of answers.",
+  "Service artifacts that sit INSIDE answers (kept, cannot be excluded without splitting a question): file-name lines 'Геоэкологическое+нормирование+и+экспертиза_[ФИО]_2025(2).pdf' at blocks 18 and 172; source-citation lines 'ИПС \"Әділет\"' at blocks 72, 109, 149, 162, 175; 'Всемирная организация здравоохранения' at 141.",
+  "Chat-assistant phrases kept in answers: block 15 'Согласно твоему УМКД, коэффициенты составляют:'; block 33 'Согласно УМКД, выделяют...'; other 'В УМКД' mentions at blocks 48 and 169.",
+  "Question 56 (экологический список исключений) answer says the term has no unambiguous definition (blocks 523-525); content is hedged but not empty."
+ ]
+}

@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Source documents and raw ASTs stay local: they contain staff names/signatures and are not published.
+pipeline/sources/
+pipeline/ast/
+pipeline/__pycache__/
+test-results/
+playwright-report/
+.review-tmp/

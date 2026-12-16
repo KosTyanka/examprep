@@ -1,0 +1,250 @@
+{
+ "id": "population",
+ "structure": "tickets",
+ "tickets": 25,
+ "questions": 75,
+ "source_blocks": 882,
+ "source_image_refs": 20,
+ "source_table_refs": 7,
+ "excluded_image_refs": 0,
+ "excluded_table_refs": 0,
+ "output_images": 19,
+ "output_unique_image_files": 19,
+ "output_tables": 7,
+ "dropped_placeholder_images": 0,
+ "withheld_third_party_images": 1,
+ "missing_images": [],
+ "demoted_long_headings": 1,
+ "dropped_artifact_lines": [
+  "Копировать Где:"
+ ],
+ "citation_pill_lines": [],
+ "title_leadins_stripped": 17,
+ "title_block_false": 17,
+ "excluded_ranges": [
+  {
+   "from": 0,
+   "to": 2,
+   "kind": "personal",
+   "reason": "title/approval page with staff names + ticket 1 header",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 30,
+   "to": 35,
+   "kind": "personal",
+   "reason": "ticket 1 footer (protocol, developer, head, signatures, form code)",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 36,
+   "to": 37,
+   "kind": "marker",
+   "reason": "ticket 2 header (По дисциплине / Предназначен)",
+   "text": "По дисциплине «География населения с основами демографии» / Предназначен для обучающихся по образовательной программе 6B05209 - «География»"
+  },
+  {
+   "from": 64,
+   "to": 69,
+   "kind": "personal",
+   "reason": "ticket 2 footer (protocol, developer, head, signatures, form code)",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 70,
+   "to": 71,
+   "kind": "marker",
+   "reason": "ticket 3 header (По дисциплине / Предназначен)",
+   "text": "По дисциплине «География населения с основами демографии» / Предназначен для обучающихся по образовательной программе 6B05209 - «География»"
+  },
+  {
+   "from": 99,
+   "to": 104,
+   "kind": "personal",
+   "reason": "ticket 3 footer (protocol, developer, head, signatures, form code)",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 105,
+   "to": 106,
+   "kind": "marker",
+   "reason": "ticket 4 header (По дисциплине / Предназначен)",
+   "text": "По дисциплине «География населения с основами демографии» / Предназначен для обучающихся по образовательной программе 6B05209 - «География»"
+  },
+  {
+   "from": 131,
+   "to": 136,
+   "kind": "personal",
+   "reason": "ticket 4 footer (protocol, developer, head, signatures, form code)",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 137,
+   "to": 138,
+   "kind": "marker",
+   "reason": "ticket 5 header (По дисциплине / Предназначен)",
+   "text": "По дисциплине «География населения с основами демографии» / Предназначен для обучающихся по образовательной программе 6B05209 - «География»"
+  },
+  {
+   "from": 166,
+   "to": 171,
+   "kind": "personal",
+   "reason": "ticket 5 footer (protocol, developer, head, signatures, form code)",
+   "text": "[скрыто: персональные данные]"
+  },
+  {
+   "from": 172,
+   "to": 173,
+   "kind": "marker",
+   "reason": "ticket 6 header (По дисциплине / Предназначен)",
+   "text": "По дисциплине «География населения с основами демографии» / Предназначен для обучающихся по образовательной программе 6B05209 - «География»"
+  },
+  {
+   "from": 202,
+   "to": 202,
+   "kind": "marker",
+   "reason": "ticket 7 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 7"
+  },
+  {
+   "from": 285,
+   "to": 285,
+   "kind": "marker",
+   "reason": "ticket 8 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 8"
+  },
+  {
+   "from": 319,
+   "to": 319,
+   "kind": "marker",
+   "reason": "ticket 9 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 9"
+  },
+  {
+   "from": 376,
+   "to": 376,
+   "kind": "marker",
+   "reason": "ticket 10 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 10"
+  },
+  {
+   "from": 444,
+   "to": 444,
+   "kind": "marker",
+   "reason": "ticket 11 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 11"
+  },
+  {
+   "from": 482,
+   "to": 482,
+   "kind": "marker",
+   "reason": "ticket 12 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 12"
+  },
+  {
+   "from": 530,
+   "to": 530,
+   "kind": "marker",
+   "reason": "ticket 13 header",
+   "text": "ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № 13"
+  },
+  {
+   "from": 573,
+   "to": 573,
+   "kind": "marker",
+   "reason": "ticket 14 header",
+   "text": "Билет № 14"
+  },
+  {
+   "from": 598,
+   "to": 598,
+   "kind": "marker",
+   "reason": "ticket 15 header",
+   "text": "Билет № 15"
+  },
+  {
+   "from": 630,
+   "to": 630,
+   "kind": "marker",
+   "reason": "ticket 16 header",
+   "text": "Билет № 16"
+  },
+  {
+   "from": 662,
+   "to": 662,
+   "kind": "marker",
+   "reason": "ticket 17 header",
+   "text": "Билет № 17"
+  },
+  {
+   "from": 700,
+   "to": 700,
+   "kind": "marker",
+   "reason": "ticket 18 header",
+   "text": "Билет № 18"
+  },
+  {
+   "from": 733,
+   "to": 733,
+   "kind": "marker",
+   "reason": "ticket 19 header",
+   "text": "Билет № 19"
+  },
+  {
+   "from": 768,
+   "to": 768,
+   "kind": "marker",
+   "reason": "ticket 20 header",
+   "text": "Билет № 20"
+  },
+  {
+   "from": 787,
+   "to": 787,
+   "kind": "marker",
+   "reason": "ticket 21 header",
+   "text": "Билет № 21"
+  },
+  {
+   "from": 805,
+   "to": 805,
+   "kind": "marker",
+   "reason": "ticket 22 header",
+   "text": "Билет № 22"
+  },
+  {
+   "from": 827,
+   "to": 827,
+   "kind": "marker",
+   "reason": "ticket 23 header",
+   "text": "Билет № 23"
+  },
+  {
+   "from": 842,
+   "to": 842,
+   "kind": "marker",
+   "reason": "ticket 24 header",
+   "text": "Билет № 24"
+  },
+  {
+   "from": 865,
+   "to": 865,
+   "kind": "marker",
+   "reason": "ticket 25 header",
+   "text": "Билет № 25"
+  }
+ ],
+ "empty_answers": [],
+ "chars_total": 123277,
+ "seg_notes": [
+  "Structure: 25 tickets x 3 questions = 75; no tickets missing, none with a different question count.",
+  "Tickets 1-5 have full header/footer blocks (protocol, developer, head, signatures, form code); block 0 merges the title page with the ticket 1 header; headers of tickets 2-6 are the two paragraphs 'По дисциплине'/'Предназначен' (blocks 36-37, 70-71, 105-106, 137-138, 172-173).",
+  "Tickets 6-25 have no footer; tickets 7-13 start with a one-block marker 'ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № N' and tickets 14-25 with 'Билет № N' (blocks 202, 285, 319, 376, 444, 482, 530, 573, 598, 630, 662, 700, 733, 768, 787, 805, 827, 842, 865). Ticket 25 runs to the last block 881.",
+  "Tickets 7-13 (and 14.1, 16.3, 17.3, 19.x) have question titles as Header H1 blocks; inner H1 headings (sub-sections) and OrderedLists with start=1..3 inside answers are NOT new questions (e.g. blocks 330, 470 T11Q3 is a true question start, 469 is a stray H1 fragment inside T11Q2, 667-672 and 810, 868, 301-314 are inner lists).",
+  "Titles in T9Q2 ('2. ...') and T13Q1 ('1. ...') had a number prefix typed into the heading text; it was stripped from title.",
+  "titleBlock=false for T14Q2, T14Q3, T15Q2, T15Q3, T16Q1, T16Q2, T17Q1, T17Q2, T18Q2, T18Q3, T21Q1, T23Q1-Q3, T24Q1-Q2, T25Q3: the title is the bold/lead-in sentence at the start of the same paragraph as the answer text (blocks 584, 592, 610, 621, 631, 642, 663, 678, 712, 723, 788, 828, 834, 839, 843, 851, 877); title was set manually, may need per-case trimming.",
+  "UI copy-artifacts inside T7Q1 answer (kept): blocks 207 'Формула для копирования в Word ...' and 208 'Копировать Где:'.",
+  "Empty H1 headings/stray fragments inside answers (kept): 249, 277, 354, 520, 646, 681, 469 (fragment 'территорий с длительным снижением рождаемости.'), 816 ('%);' fragment), 636, 730.",
+  "Some answers are short (e.g. T23Q3 blocks 839-841, T25Q3 877-881, T20 answers 6 blocks each); T25Q3 ends abruptly at end of document - possibly truncated.",
+  "No duplicated questions across tickets detected by title; related topics repeat in different wording (e.g. demographic transition T2Q1/T12Q1/T17Q1/T22Q1, unemployment T14-T18)."
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "tourism",
+ "structure": "list",
+ "tickets": 0,
+ "questions": 75,
+ "source_blocks": 572,
+ "source_image_refs": 13,
+ "source_table_refs": 14,
+ "excluded_image_refs": 0,
+ "excluded_table_refs": 0,
+ "output_images": 13,
+ "output_unique_image_files": 12,
+ "output_tables": 14,
+ "dropped_placeholder_images": 0,
+ "withheld_third_party_images": 0,
+ "missing_images": [],
+ "demoted_long_headings": 0,
+ "dropped_artifact_lines": [
+  "География+туризма_[ФИО]_2025р (2)(1).pdf",
+  "География+туризма_[ФИО]_2025р (2)(1).pdf"
+ ],
+ "citation_pill_lines": [
+  "GOV.KZ+2",
+  "lib.wku.edu.kz+1",
+  "UNESCO World Heritage Centre+1",
+  "UN Tourism+1",
+  "untourism.int+1"
+ ],
+ "title_leadins_stripped": 0,
+ "title_block_false": 0,
+ "excluded_ranges": [
+  {
+   "from": 0,
+   "to": 0,
+   "kind": "preamble",
+   "reason": "Document heading",
+   "text": "«География туризма» (ОП «6B05209 — География»):"
+  },
+  {
+   "from": 571,
+   "to": 571,
+   "kind": "personal",
+   "reason": "Compiler name",
+   "text": "[скрыто: персональные данные]"
+  }
+ ],
+ "empty_answers": [],
+ "chars_total": 139715,
+ "seg_notes": [
+  "Q1-19 are plain paragraphs, Q20-75 are ordered-list items (start=N); numbering 1..75 sequential, no gaps/duplicates.",
+  "Q57-Q75 (blocks 533-570) have a one-block answer (a BlockQuote right after the title) - short/condensed answers vs earlier ones.",
+  "Source-citation / stray lines kept inside answers (not excluded, to keep ranges contiguous): blocks 10,46,58,65-66,89,106,108,118,134,155,160,243,261 (e.g. untourism.int, GOV.KZ+2, PDF file name География+туризма_[ФИО]...pdf at 46 and 58 - likely artifacts).",
+  "Block 0 excluded as preamble; block 571 (Составитель: ... [ФИО]) excluded as personal.",
+  "No leftover chat-assistant phrases found by keyword scan."
+ ]
+}

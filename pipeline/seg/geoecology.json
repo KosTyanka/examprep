@@ -1,0 +1,701 @@
+{
+ "id": "geoecology",
+ "title": "Геоэкологическое нормирование и экспертиза",
+ "structure": "list",
+ "exclude": [
+  {
+   "from": 0,
+   "to": 1,
+   "kind": "preamble",
+   "reason": "discipline title and 'Всего вопросов: 75'"
+  }
+ ],
+ "questions": [
+  {
+   "ticket": null,
+   "n": 1,
+   "title": "Основы нормирования в области охраны окружающей среды",
+   "start": 2,
+   "end": 10,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 2,
+   "title": "Расчёт индекса загрязнения атмосферы",
+   "start": 11,
+   "end": 20,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 3,
+   "title": "Санитарно-гигиенические разрывы",
+   "start": 21,
+   "end": 30,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 4,
+   "title": "Система экологических нормативов и стандартов",
+   "start": 31,
+   "end": 38,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 5,
+   "title": "Предельно допустимые выбросы загрязняющих веществ в атмосферу",
+   "start": 39,
+   "end": 49,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 6,
+   "title": "Геоэкологическая экспертиза",
+   "start": 50,
+   "end": 59,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 7,
+   "title": "Основные природоохранные конвенции и нормативы",
+   "start": 60,
+   "end": 66,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 8,
+   "title": "Классы опасности токсических веществ",
+   "start": 67,
+   "end": 76,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 9,
+   "title": "Нормирование природопользования в Республике Казахстан",
+   "start": 77,
+   "end": 86,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 10,
+   "title": "Исторические этапы охраны окружающей среды",
+   "start": 87,
+   "end": 93,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 11,
+   "title": "Нормативы загрязнения атмосферного воздуха",
+   "start": 94,
+   "end": 103,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 12,
+   "title": "Нормативно-правовое обеспечение экологической экспертизы",
+   "start": 104,
+   "end": 111,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 13,
+   "title": "Геоэкологические нормативы",
+   "start": 112,
+   "end": 120,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 14,
+   "title": "Основы геоэкологической экспертизы: цели, задачи и принципы экологической экспертизы",
+   "start": 121,
+   "end": 129,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 15,
+   "title": "Определение нормативов загрязнения атмосферного воздуха",
+   "start": 130,
+   "end": 141,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 16,
+   "title": "Требования, предъявляемые к материалам оценки воздействия на окружающую среду",
+   "start": 142,
+   "end": 151,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 17,
+   "title": "Характеристика радиационной опасности",
+   "start": 152,
+   "end": 163,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 18,
+   "title": "Контроль качества водной среды",
+   "start": 164,
+   "end": 176,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 19,
+   "title": "Нормирование качества окружающей среды",
+   "start": 177,
+   "end": 185,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 20,
+   "title": "Нормирование загрязняющих веществ в воздухе.",
+   "start": 186,
+   "end": 198,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 21,
+   "title": "Модель процесса экологической оценки.",
+   "start": 199,
+   "end": 207,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 22,
+   "title": "Оценка влияния различных отраслей хозяйства (энергетики, черной и цветной металлургии, нефтегазовой отрасли) на состояние окружающей среды.",
+   "start": 208,
+   "end": 222,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 23,
+   "title": "Организация экологической экспертизы в Республике Казахстан.",
+   "start": 223,
+   "end": 234,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 24,
+   "title": "Нормативы предельно допустимых выбросов в атмосферу.",
+   "start": 235,
+   "end": 244,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 25,
+   "title": "Интегральные исследования состава окружающей среды, оценка экологического неблагополучия окружающей среды, территорий; экологическая безопасность населения.",
+   "start": 245,
+   "end": 259,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 26,
+   "title": "Интегральные показатели качества вод.",
+   "start": 260,
+   "end": 267,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 27,
+   "title": "Государственный экологический контроль за исполнением требований заключения экологической экспертизы.",
+   "start": 268,
+   "end": 275,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 28,
+   "title": "Нормативы для продуктов питания.",
+   "start": 276,
+   "end": 282,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 29,
+   "title": "Нормирование водных ресурсов.",
+   "start": 283,
+   "end": 290,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 30,
+   "title": "Природоохранные зоны.",
+   "start": 291,
+   "end": 298,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 31,
+   "title": "Нормирование состояния почвы и геоэкосистем.",
+   "start": 299,
+   "end": 307,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 32,
+   "title": "Порядок лицензирования деятельности в области охраны окружающей среды.",
+   "start": 308,
+   "end": 316,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 33,
+   "title": "Основные положения Конвенции об оценке воздействия на окружающую среду в трансграничном аспекте.",
+   "start": 317,
+   "end": 323,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 34,
+   "title": "Понятие предельно допустимой концентрации (ПДК), её структура и основные составляющие.",
+   "start": 324,
+   "end": 338,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 35,
+   "title": "Организация экологической экспертизы в Республике Казахстан.",
+   "start": 339,
+   "end": 353,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 36,
+   "title": "Экологическая маркировка.",
+   "start": 354,
+   "end": 363,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 37,
+   "title": "Основные принципы геоэкологического нормирования",
+   "start": 364,
+   "end": 371,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 38,
+   "title": "Система природоохранных норм и нормативов",
+   "start": 372,
+   "end": 379,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 39,
+   "title": "Нормирование и контроль загрязнения почв",
+   "start": 380,
+   "end": 388,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 40,
+   "title": "Порядок проведения государственной экологической экспертизы",
+   "start": 389,
+   "end": 396,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 41,
+   "title": "Основные задачи и функции органа государственной экологической экспертизы",
+   "start": 397,
+   "end": 403,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 42,
+   "title": "Нормативы предельно допустимых сбросов сточных вод",
+   "start": 404,
+   "end": 411,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 43,
+   "title": "Стандартизация. Экологическая сертификация.",
+   "start": 412,
+   "end": 419,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 44,
+   "title": "Международный опыт в области экологической экспертизы.",
+   "start": 420,
+   "end": 427,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 45,
+   "title": "Расчет парниковых газов.",
+   "start": 428,
+   "end": 437,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 46,
+   "title": "Нормирование образования и размещения отходов.",
+   "start": 438,
+   "end": 447,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 47,
+   "title": "Экологическая экспертиза, проводимая в масштабе региона или отрасли.",
+   "start": 448,
+   "end": 455,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 48,
+   "title": "Основные агрохимические показатели.",
+   "start": 456,
+   "end": 463,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 49,
+   "title": "Основы стандартизации и структурные элементы ГОСТ.",
+   "start": 464,
+   "end": 471,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 50,
+   "title": "Система природоохранных норм и нормативов.",
+   "start": 472,
+   "end": 480,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 51,
+   "title": "Виды и источники загрязнения окружающей среды.",
+   "start": 481,
+   "end": 488,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 52,
+   "title": "Исторические предпосылки формирования оценки воздействия на окружающую среду (ОВОС) и международный опыт её применения.",
+   "start": 489,
+   "end": 495,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 53,
+   "title": "Нормативы предельно допустимого воздействия и токсикологические основы нормирования.",
+   "start": 496,
+   "end": 505,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 54,
+   "title": "Гигиеническое нормирование химических веществ в атмосферном воздухе населенных мест.",
+   "start": 506,
+   "end": 514,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 55,
+   "title": "Нормативы предельно допустимых сбросов сточных вод.",
+   "start": 515,
+   "end": 521,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 56,
+   "title": "Понятие, назначение и порядок формирования экологического списка исключений.",
+   "start": 522,
+   "end": 525,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 57,
+   "title": "Нормативное регулирование образования отходов и требований к их размещению",
+   "start": 526,
+   "end": 529,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 58,
+   "title": "Оценка экологической безопасности промышленного предприятия",
+   "start": 530,
+   "end": 534,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 59,
+   "title": "Водоохранные зоны",
+   "start": 535,
+   "end": 540,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 60,
+   "title": "Основные природоохранные конвенции и нормативы",
+   "start": 541,
+   "end": 554,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 61,
+   "title": "Определение размеров ущерба от загрязнения земель химическими веществами",
+   "start": 555,
+   "end": 562,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 62,
+   "title": "Определение, структура и виды предельно допустимых концентраций",
+   "start": 563,
+   "end": 568,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 63,
+   "title": "Понятие предельно допустимого сброса (ПДС), его виды и методы расчёта",
+   "start": 569,
+   "end": 580,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 64,
+   "title": "Сравнительный анализ оценки воздействия на окружающую среду (ОВОС) и экологической экспертизы",
+   "start": 581,
+   "end": 585,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 65,
+   "title": "Научные основы охраны биосферы и концепция ноосферы В. И. Вернадского",
+   "start": 586,
+   "end": 593,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 66,
+   "title": "Экологическое нормирование состояния территорий в Республике Казахстан",
+   "start": 594,
+   "end": 599,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 67,
+   "title": "Экологическая экспертиза, проводимая в масштабе региона или отрасли",
+   "start": 600,
+   "end": 606,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 68,
+   "title": "Нормирование и контроль загрязнения почв",
+   "start": 607,
+   "end": 614,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 69,
+   "title": "Понятие и состав экологического правонарушения. Виды юридической ответственности за экологические правонарушения",
+   "start": 615,
+   "end": 622,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 70,
+   "title": "Система экологических нормативов и стандартов",
+   "start": 623,
+   "end": 630,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 71,
+   "title": "Параметры и критерии оценки состояния территории в зоне расположения объекта воздействия на окружающую среду",
+   "start": 631,
+   "end": 644,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 72,
+   "title": "Понятие, цели, задачи и основные принципы геоэкологической экспертизы",
+   "start": 645,
+   "end": 652,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 73,
+   "title": "Развитие систем экологической оценки и экологической экспертизы",
+   "start": 653,
+   "end": 659,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 74,
+   "title": "Стандартизация. Структура ГОСТа",
+   "start": 660,
+   "end": 666,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": null,
+   "n": 75,
+   "title": "Нормирование водных ресурсов",
+   "start": 667,
+   "end": 676,
+   "section": null,
+   "titleBlock": true
+  }
+ ],
+ "notes": [
+  "Found 75 questions numbered 1..75, matching the declared 75; no gaps or duplicates. No tickets or thematic sections.",
+  "Questions 1-19 are H2 headings; 20-56 are single-item ordered lists (start=20..56); 57-75 are plain paragraphs starting with 'NN. '. Internal H1/H2 headings and nested lists are part of answers.",
+  "Service artifacts that sit INSIDE answers (kept, cannot be excluded without splitting a question): file-name lines 'Геоэкологическое+нормирование+и+экспертиза_[ФИО]_2025(2).pdf' at blocks 18 and 172; source-citation lines 'ИПС \"Әділет\"' at blocks 72, 109, 149, 162, 175; 'Всемирная организация здравоохранения' at 141.",
+  "Chat-assistant phrases kept in answers: block 15 'Согласно твоему УМКД, коэффициенты составляют:'; block 33 'Согласно УМКД, выделяют...'; other 'В УМКД' mentions at blocks 48 and 169.",
+  "Question 56 (экологический список исключений) answer says the term has no unambiguous definition (blocks 523-525); content is hedged but not empty."
+ ],
+ "stats": {
+  "tickets": 0,
+  "questions": 75
+ }
+}

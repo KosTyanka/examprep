@@ -1,0 +1,880 @@
+{
+ "id": "population",
+ "title": "География населения с основами демографии",
+ "structure": "tickets",
+ "exclude": [
+  {
+   "from": 0,
+   "to": 2,
+   "kind": "personal",
+   "reason": "title/approval page with staff names + ticket 1 header"
+  },
+  {
+   "from": 30,
+   "to": 35,
+   "kind": "personal",
+   "reason": "ticket 1 footer (protocol, developer, head, signatures, form code)"
+  },
+  {
+   "from": 36,
+   "to": 37,
+   "kind": "marker",
+   "reason": "ticket 2 header (По дисциплине / Предназначен)"
+  },
+  {
+   "from": 64,
+   "to": 69,
+   "kind": "personal",
+   "reason": "ticket 2 footer (protocol, developer, head, signatures, form code)"
+  },
+  {
+   "from": 70,
+   "to": 71,
+   "kind": "marker",
+   "reason": "ticket 3 header (По дисциплине / Предназначен)"
+  },
+  {
+   "from": 99,
+   "to": 104,
+   "kind": "personal",
+   "reason": "ticket 3 footer (protocol, developer, head, signatures, form code)"
+  },
+  {
+   "from": 105,
+   "to": 106,
+   "kind": "marker",
+   "reason": "ticket 4 header (По дисциплине / Предназначен)"
+  },
+  {
+   "from": 131,
+   "to": 136,
+   "kind": "personal",
+   "reason": "ticket 4 footer (protocol, developer, head, signatures, form code)"
+  },
+  {
+   "from": 137,
+   "to": 138,
+   "kind": "marker",
+   "reason": "ticket 5 header (По дисциплине / Предназначен)"
+  },
+  {
+   "from": 166,
+   "to": 171,
+   "kind": "personal",
+   "reason": "ticket 5 footer (protocol, developer, head, signatures, form code)"
+  },
+  {
+   "from": 172,
+   "to": 173,
+   "kind": "marker",
+   "reason": "ticket 6 header (По дисциплине / Предназначен)"
+  },
+  {
+   "from": 202,
+   "to": 202,
+   "kind": "marker",
+   "reason": "ticket 7 header"
+  },
+  {
+   "from": 285,
+   "to": 285,
+   "kind": "marker",
+   "reason": "ticket 8 header"
+  },
+  {
+   "from": 319,
+   "to": 319,
+   "kind": "marker",
+   "reason": "ticket 9 header"
+  },
+  {
+   "from": 376,
+   "to": 376,
+   "kind": "marker",
+   "reason": "ticket 10 header"
+  },
+  {
+   "from": 444,
+   "to": 444,
+   "kind": "marker",
+   "reason": "ticket 11 header"
+  },
+  {
+   "from": 482,
+   "to": 482,
+   "kind": "marker",
+   "reason": "ticket 12 header"
+  },
+  {
+   "from": 530,
+   "to": 530,
+   "kind": "marker",
+   "reason": "ticket 13 header"
+  },
+  {
+   "from": 573,
+   "to": 573,
+   "kind": "marker",
+   "reason": "ticket 14 header"
+  },
+  {
+   "from": 598,
+   "to": 598,
+   "kind": "marker",
+   "reason": "ticket 15 header"
+  },
+  {
+   "from": 630,
+   "to": 630,
+   "kind": "marker",
+   "reason": "ticket 16 header"
+  },
+  {
+   "from": 662,
+   "to": 662,
+   "kind": "marker",
+   "reason": "ticket 17 header"
+  },
+  {
+   "from": 700,
+   "to": 700,
+   "kind": "marker",
+   "reason": "ticket 18 header"
+  },
+  {
+   "from": 733,
+   "to": 733,
+   "kind": "marker",
+   "reason": "ticket 19 header"
+  },
+  {
+   "from": 768,
+   "to": 768,
+   "kind": "marker",
+   "reason": "ticket 20 header"
+  },
+  {
+   "from": 787,
+   "to": 787,
+   "kind": "marker",
+   "reason": "ticket 21 header"
+  },
+  {
+   "from": 805,
+   "to": 805,
+   "kind": "marker",
+   "reason": "ticket 22 header"
+  },
+  {
+   "from": 827,
+   "to": 827,
+   "kind": "marker",
+   "reason": "ticket 23 header"
+  },
+  {
+   "from": 842,
+   "to": 842,
+   "kind": "marker",
+   "reason": "ticket 24 header"
+  },
+  {
+   "from": 865,
+   "to": 865,
+   "kind": "marker",
+   "reason": "ticket 25 header"
+  }
+ ],
+ "questions": [
+  {
+   "ticket": 1,
+   "n": 1,
+   "title": "География населения и демография: объект и предмет, источники данных о населении. Международные базы данных о населении.",
+   "start": 3,
+   "end": 12,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 2,
+   "title": "Брак, семья и домохозяйство: содержание и различия понятий.",
+   "start": 13,
+   "end": 19,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 3,
+   "title": "Международные миграционные коридоры: условия формирования и примеры.",
+   "start": 20,
+   "end": 29,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 1,
+   "title": "Историческая динамика численности населения мира. Причины ускорения роста населения в XX веке.",
+   "start": 38,
+   "end": 46,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 2,
+   "title": "Воспроизводство населения: понятие и демографические процессы замещения поколений.",
+   "start": 47,
+   "end": 54,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 3,
+   "title": "Опорный каркас расселения и его элементы.",
+   "start": 55,
+   "end": 63,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 1,
+   "title": "Абсолютные и относительные демографические показатели. Их применение при сравнении территорий.",
+   "start": 72,
+   "end": 82,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 2,
+   "title": "Половая структура населения: показатели и причины возрастных различий.",
+   "start": 83,
+   "end": 90,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 3,
+   "title": "Урбанизация: понятие, показатели уровня и динамики.",
+   "start": 91,
+   "end": 98,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 1,
+   "title": "Рождаемость, плодовитость и репродуктивное поведение: основные понятия и их взаимосвязь.",
+   "start": 107,
+   "end": 114,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 2,
+   "title": "Этногеография: предмет изучения и источники сведений об этническом составе населения.",
+   "start": 115,
+   "end": 122,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 3,
+   "title": "Трудовые ресурсы и экономически активное население. Состав рабочей силы.",
+   "start": 123,
+   "end": 130,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 1,
+   "title": "Общий и возрастные коэффициенты смертности. Влияние возрастной структуры на общий коэффициент смертности.",
+   "start": 139,
+   "end": 148,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 2,
+   "title": "Миграция населения и маятниковые поездки: основные понятия и различия.",
+   "start": 149,
+   "end": 157,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 3,
+   "title": "Задачи демографического прогнозирования и его применение в региональном планировании.",
+   "start": 158,
+   "end": 165,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 1,
+   "title": "Перепись населения и текущий учет демографических событий.",
+   "start": 174,
+   "end": 181,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 2,
+   "title": "Брутто-коэффициент воспроизводства населения и его связь с суммарным коэффициентом рождаемости.",
+   "start": 182,
+   "end": 189,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 3,
+   "title": "Стадии урбанизации по модели Ван ден Берга. Динамика населения городского ядра и пригородов.",
+   "start": 190,
+   "end": 201,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 1,
+   "title": "Абсолютный прирост, темп роста и темп прироста населения: порядок расчета.",
+   "start": 203,
+   "end": 244,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 2,
+   "title": "Половозрастные пирамиды прогрессивного, стационарного и регрессивного типов.",
+   "start": 245,
+   "end": 260,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 3,
+   "title": "Занятость населения: основные показатели и отраслевая структура.",
+   "start": 261,
+   "end": 284,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 1,
+   "title": "Общие и частные демографические коэффициенты: различия и примеры.",
+   "start": 286,
+   "end": 298,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 2,
+   "title": "Этногенез и факторы формирования этносов.",
+   "start": 299,
+   "end": 304,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 3,
+   "title": "Метод экстраполяции в демографическом прогнозировании и ограничения его применения.",
+   "start": 305,
+   "end": 318,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 1,
+   "title": "Общий и специальный коэффициенты рождаемости: расчет и различия.",
+   "start": 320,
+   "end": 341,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 2,
+   "title": "Классификация миграций населения по направлению и продолжительности.",
+   "start": 342,
+   "end": 352,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 3,
+   "title": "Международная трудовая миграция: причины и последствия для стран происхождения и назначения.",
+   "start": 353,
+   "end": 375,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 1,
+   "title": "Младенческая и материнская смертность: показатели и исходные данные для расчета.",
+   "start": 377,
+   "end": 400,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 2,
+   "title": "Общие коэффициенты брачности и разводимости: расчет и ограничения при сравнении регионов.",
+   "start": 401,
+   "end": 422,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 3,
+   "title": "Критерии выделения городских и сельских поселений. Сопоставимость показателей городского населения разных стран.",
+   "start": 423,
+   "end": 443,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 1,
+   "title": "Регистры населения и выборочные обследования: назначение и примеры применения.",
+   "start": 445,
+   "end": 456,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 2,
+   "title": "Медианный возраст и коэффициенты демографической нагрузки. Сравнение возрастной структуры территорий.",
+   "start": 457,
+   "end": 469,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 3,
+   "title": "Когортно-компонентный метод демографического прогнозирования: учет рождаемости, смертности и миграции.",
+   "start": 470,
+   "end": 481,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 1,
+   "title": "Стадии классического демографического перехода. Динамика рождаемости и смертности.",
+   "start": 483,
+   "end": 502,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 2,
+   "title": "Языковой состав населения: языковые семьи и группы.",
+   "start": 503,
+   "end": 522,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 3,
+   "title": "Беженцы и внутренне перемещенные лица: различия по характеру перемещения",
+   "start": 523,
+   "end": 529,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 1,
+   "title": "Стандартизация демографических коэффициентов на примере сравнения смертности.",
+   "start": 531,
+   "end": 543,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 2,
+   "title": "Сальдо миграции и миграционный оборот: расчет и интерпретация.",
+   "start": 544,
+   "end": 560,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 3,
+   "title": "Средняя плотность населения и ее применение при оценке характера расселения.",
+   "start": 561,
+   "end": 572,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 1,
+   "title": "Суммарный коэффициент рождаемости: расчёт по возрастным коэффициентам и интерпретация",
+   "start": 574,
+   "end": 583,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 2,
+   "title": "Средний возраст вступления в первый брак как показатель изменения брачности",
+   "start": 584,
+   "end": 591,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 14,
+   "n": 3,
+   "title": "Городские агломерации и мегалополисы: различия и условия формирования",
+   "start": 592,
+   "end": 597,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 15,
+   "n": 1,
+   "title": "Таблица смертности: вероятность смерти в возрастном интервале и число доживающих до следующего возраста",
+   "start": 599,
+   "end": 609,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 2,
+   "title": "Нетто-коэффициент воспроизводства населения и учёт смертности женщин",
+   "start": 610,
+   "end": 620,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 15,
+   "n": 3,
+   "title": "Безработица: критерии отнесения к безработным и расчёт уровня безработицы",
+   "start": 621,
+   "end": 629,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 16,
+   "n": 1,
+   "title": "Методы изучения территориальных различий в размещении населения",
+   "start": 631,
+   "end": 641,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 16,
+   "n": 2,
+   "title": "Конфессиональный состав населения и способы его картографического отображения",
+   "start": 642,
+   "end": 652,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 16,
+   "n": 3,
+   "title": "Компактное и рассредоточенное сельское расселение: особенности и факторы формирования",
+   "start": 653,
+   "end": 661,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 1,
+   "title": "Территориальные различия демографического перехода на примере отдельных стран",
+   "start": 663,
+   "end": 677,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 17,
+   "n": 2,
+   "title": "Теория миграции Эверетта Ли: факторы выталкивания, притяжения и препятствия",
+   "start": 678,
+   "end": 686,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 17,
+   "n": 3,
+   "title": "Правило Ципфа и его применение к анализу системы городов",
+   "start": 687,
+   "end": 699,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 1,
+   "title": "Продольный и поперечный демографический анализ: особенности и примеры применения",
+   "start": 701,
+   "end": 711,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 2,
+   "title": "Типы домохозяйств: критерии выделения и примеры",
+   "start": 712,
+   "end": 722,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 18,
+   "n": 3,
+   "title": "Виды безработицы. Фрикционная и структурная безработица",
+   "start": 723,
+   "end": 732,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 19,
+   "n": 1,
+   "title": "Откладывание рождения детей и его влияние на суммарный коэффициент рождаемости и итоговую рождаемость поколения",
+   "start": 734,
+   "end": 747,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 2,
+   "title": "Простое, расширенное и суженное воспроизводство населения. Критерий их выделения",
+   "start": 748,
+   "end": 757,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 3,
+   "title": "Сценарии демографического прогноза на примере различных предположений о рождаемости",
+   "start": 758,
+   "end": 767,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 1,
+   "title": "Ожидаемая продолжительность жизни при рождении: смысл показателя и расчет по таблице смертности",
+   "start": 769,
+   "end": 774,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 2,
+   "title": "Демографическое старение под влиянием снижения рождаемости и роста продолжительности жизни",
+   "start": 775,
+   "end": 780,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 3,
+   "title": "«Утечка умов» и ее последствия для страны происхождения",
+   "start": 781,
+   "end": 786,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 1,
+   "title": "Компоненты изменения численности населения и источники данных для их оценки",
+   "start": 788,
+   "end": 793,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 21,
+   "n": 2,
+   "title": "Теория миграционного перехода Уилбура Зелинского",
+   "start": 794,
+   "end": 798,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 3,
+   "title": "Индекс человеческого развития: основные измерения и показатели",
+   "start": 799,
+   "end": 804,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 1,
+   "title": "Демографический взрыв: условия возникновения и связь со стадиями демографического перехода",
+   "start": 806,
+   "end": 811,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 2,
+   "title": "Изменения брачного и семейного поведения в концепции второго демографического перехода",
+   "start": 812,
+   "end": 819,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 3,
+   "title": "Демографическая ситуация в Казахстане. Региональные различия естественного прироста и миграции",
+   "start": 820,
+   "end": 826,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 1,
+   "title": "Демографическая сетка Лексиса: возраст, календарное время и поколение",
+   "start": 828,
+   "end": 833,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 23,
+   "n": 2,
+   "title": "Меры демографической политики по поддержке семей с детьми и механизмы их действия",
+   "start": 834,
+   "end": 838,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 23,
+   "n": 3,
+   "title": "Основные инструменты миграционной политики Казахстана и их назначение",
+   "start": 839,
+   "end": 841,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 24,
+   "n": 1,
+   "title": "Экономические и социально-культурные факторы репродуктивного поведения",
+   "start": 843,
+   "end": 850,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 24,
+   "n": 2,
+   "title": "Демографический дивиденд: условия его реализации и связь с экономическим ростом",
+   "start": 851,
+   "end": 858,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 24,
+   "n": 3,
+   "title": "Сельское расселение Казахстана: влияние природных условий и хозяйственной специализации",
+   "start": 859,
+   "end": 864,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 1,
+   "title": "Эпидемиологический переход и изменение структуры причин смерти",
+   "start": 866,
+   "end": 869,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 2,
+   "title": "Этнический и языковой состав населения Казахстана по данным переписей",
+   "start": 870,
+   "end": 876,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 3,
+   "title": "Субурбанизация и контрурбанизация: направления перемещения населения и примеры",
+   "start": 877,
+   "end": 881,
+   "section": null,
+   "titleBlock": false
+  }
+ ],
+ "notes": [
+  "Structure: 25 tickets x 3 questions = 75; no tickets missing, none with a different question count.",
+  "Tickets 1-5 have full header/footer blocks (protocol, developer, head, signatures, form code); block 0 merges the title page with the ticket 1 header; headers of tickets 2-6 are the two paragraphs 'По дисциплине'/'Предназначен' (blocks 36-37, 70-71, 105-106, 137-138, 172-173).",
+  "Tickets 6-25 have no footer; tickets 7-13 start with a one-block marker 'ЭКЗАМЕНАЦИОННЫЙ БИЛЕТ № N' and tickets 14-25 with 'Билет № N' (blocks 202, 285, 319, 376, 444, 482, 530, 573, 598, 630, 662, 700, 733, 768, 787, 805, 827, 842, 865). Ticket 25 runs to the last block 881.",
+  "Tickets 7-13 (and 14.1, 16.3, 17.3, 19.x) have question titles as Header H1 blocks; inner H1 headings (sub-sections) and OrderedLists with start=1..3 inside answers are NOT new questions (e.g. blocks 330, 470 T11Q3 is a true question start, 469 is a stray H1 fragment inside T11Q2, 667-672 and 810, 868, 301-314 are inner lists).",
+  "Titles in T9Q2 ('2. ...') and T13Q1 ('1. ...') had a number prefix typed into the heading text; it was stripped from title.",
+  "titleBlock=false for T14Q2, T14Q3, T15Q2, T15Q3, T16Q1, T16Q2, T17Q1, T17Q2, T18Q2, T18Q3, T21Q1, T23Q1-Q3, T24Q1-Q2, T25Q3: the title is the bold/lead-in sentence at the start of the same paragraph as the answer text (blocks 584, 592, 610, 621, 631, 642, 663, 678, 712, 723, 788, 828, 834, 839, 843, 851, 877); title was set manually, may need per-case trimming.",
+  "UI copy-artifacts inside T7Q1 answer (kept): blocks 207 'Формула для копирования в Word ...' and 208 'Копировать Где:'.",
+  "Empty H1 headings/stray fragments inside answers (kept): 249, 277, 354, 520, 646, 681, 469 (fragment 'территорий с длительным снижением рождаемости.'), 816 ('%);' fragment), 636, 730.",
+  "Some answers are short (e.g. T23Q3 blocks 839-841, T25Q3 877-881, T20 answers 6 blocks each); T25Q3 ends abruptly at end of document - possibly truncated.",
+  "No duplicated questions across tickets detected by title; related topics repeat in different wording (e.g. demographic transition T2Q1/T12Q1/T17Q1/T22Q1, unemployment T14-T18)."
+ ],
+ "stats": {
+  "tickets": 25,
+  "questions": 75
+ }
+}

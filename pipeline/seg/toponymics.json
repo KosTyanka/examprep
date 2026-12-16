@@ -1,0 +1,803 @@
+{
+ "id": "toponymics",
+ "title": "Основы топонимики",
+ "structure": "tickets",
+ "exclude": [
+  {
+   "from": 0,
+   "to": 0,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 17,
+   "to": 17,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 32,
+   "to": 32,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 48,
+   "to": 48,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 61,
+   "to": 61,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 76,
+   "to": 76,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 92,
+   "to": 92,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 126,
+   "to": 126,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 203,
+   "to": 203,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 212,
+   "to": 212,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 406,
+   "to": 406,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 443,
+   "to": 443,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 476,
+   "to": 476,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 514,
+   "to": 514,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 540,
+   "to": 540,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 577,
+   "to": 577,
+   "kind": "marker",
+   "reason": "ticket marker"
+  },
+  {
+   "from": 611,
+   "to": 611,
+   "kind": "marker",
+   "reason": "ticket marker"
+  }
+ ],
+ "questions": [
+  {
+   "ticket": 1,
+   "n": 1,
+   "title": "Предмет и место топонимики в системе наук.",
+   "start": 1,
+   "end": 5,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 2,
+   "title": "Номинация континентов.",
+   "start": 6,
+   "end": 11,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 1,
+   "n": 3,
+   "title": "Производственные и сельскохозяйственные топонимы.",
+   "start": 12,
+   "end": 16,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 1,
+   "title": "Основные этапы развития топонимики.",
+   "start": 18,
+   "end": 21,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 2,
+   "title": "Номинация мирового океана и его частей.",
+   "start": 22,
+   "end": 27,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 2,
+   "n": 3,
+   "title": "Торгово-транспортные и религиозно-культовые топонимы.",
+   "start": 28,
+   "end": 31,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 1,
+   "title": "Методы топонимических исследований.",
+   "start": 33,
+   "end": 36,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 2,
+   "title": "Типы поселений и типы построек в топонимии.",
+   "start": 37,
+   "end": 40,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 3,
+   "n": 3,
+   "title": "Топонимия Европы.",
+   "start": 41,
+   "end": 47,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 1,
+   "title": "Пространственная топонимика.",
+   "start": 49,
+   "end": 52,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 2,
+   "title": "Наименование и переименование географических объектов.",
+   "start": 53,
+   "end": 56,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 4,
+   "n": 3,
+   "title": "Топонимы как памятники духовной культуры человечества.",
+   "start": 57,
+   "end": 60,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 1,
+   "title": "Топонимические классы.",
+   "start": 62,
+   "end": 65,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 2,
+   "title": "Эпотопонимы. Перифразы.",
+   "start": 66,
+   "end": 69,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 5,
+   "n": 3,
+   "title": "Топонимия Азии.",
+   "start": 70,
+   "end": 75,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 1,
+   "title": "Причины возникновения топонимов.",
+   "start": 77,
+   "end": 80,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 2,
+   "title": "Классификация языков мира.",
+   "start": 81,
+   "end": 84,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 6,
+   "n": 3,
+   "title": "Топонимия Африки.",
+   "start": 85,
+   "end": 91,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 1,
+   "title": "Народные географические термины в топонимии.",
+   "start": 93,
+   "end": 97,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 2,
+   "title": "Основные принципы конверсии топонимов на географических картах.",
+   "start": 98,
+   "end": 106,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 7,
+   "n": 3,
+   "title": "Топонимия Северной Америки.",
+   "start": 107,
+   "end": 114,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 1,
+   "title": "Словообразовательные модели в топонимии.",
+   "start": 115,
+   "end": 120,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 2,
+   "title": "Проблемы стандартизации топонимии.",
+   "start": 121,
+   "end": 122,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 8,
+   "n": 3,
+   "title": "Топонимия Южной Америки.",
+   "start": 123,
+   "end": 125,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 1,
+   "title": "Топонимические форманты.",
+   "start": 127,
+   "end": 130,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 2,
+   "title": "Топонимия Австралии.",
+   "start": 131,
+   "end": 147,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 9,
+   "n": 3,
+   "title": "Гидронимы Сибири и Дальнего Востока.",
+   "start": 148,
+   "end": 149,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 1,
+   "title": "Первичные и вторичные топонимы.",
+   "start": 150,
+   "end": 157,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 2,
+   "title": "Топонимия Океании.",
+   "start": 158,
+   "end": 178,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 10,
+   "n": 3,
+   "title": "Факторы формирования топонимии Казахстана.",
+   "start": 179,
+   "end": 180,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 1,
+   "title": "Топонимы-мигранты.",
+   "start": 181,
+   "end": 183,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 2,
+   "title": "Топонимия Антарктиды.",
+   "start": 184,
+   "end": 199,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 11,
+   "n": 3,
+   "title": "Происхождение топонима Русь.",
+   "start": 200,
+   "end": 202,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 1,
+   "title": "Э. М. Мурзаев как основоположник современного геотопонимического направления исследований.",
+   "start": 204,
+   "end": 206,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 2,
+   "title": "Метафоры и символы в топонимии.",
+   "start": 207,
+   "end": 208,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 12,
+   "n": 3,
+   "title": "Специфика топонимии Египта.",
+   "start": 209,
+   "end": 211,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 1,
+   "title": "Вклад В. А. Жучкевича в развитие топонимики.",
+   "start": 213,
+   "end": 217,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 2,
+   "title": "Трансформация географических названий.",
+   "start": 218,
+   "end": 224,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 13,
+   "n": 3,
+   "title": "Особенности хоронимии США.",
+   "start": 225,
+   "end": 249,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 1,
+   "title": "Процесс топонимизации.",
+   "start": 250,
+   "end": 259,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 2,
+   "title": "Просветительская функция топонимики.",
+   "start": 260,
+   "end": 269,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 14,
+   "n": 3,
+   "title": "Особенности топонимии Польши.",
+   "start": 270,
+   "end": 271,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 1,
+   "title": "Народная этимология топонимов.",
+   "start": 272,
+   "end": 283,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 2,
+   "title": "Специфика номинации островов Вест-Индии.",
+   "start": 284,
+   "end": 287,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 15,
+   "n": 3,
+   "title": "Топонимы-мигранты США.",
+   "start": 288,
+   "end": 291,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 1,
+   "title": "Виды классификаций топонимов",
+   "start": 292,
+   "end": 323,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 2,
+   "title": "Индейская топонимия культового характера",
+   "start": 324,
+   "end": 327,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 16,
+   "n": 3,
+   "title": "Топонимы-мигранты Канады",
+   "start": 328,
+   "end": 331,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 1,
+   "title": "Топонимы, отражающие природные условия.",
+   "start": 332,
+   "end": 358,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 2,
+   "title": "Происхождение топонима Америка",
+   "start": 359,
+   "end": 364,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 17,
+   "n": 3,
+   "title": "Топонимы-мигранты Австралии",
+   "start": 365,
+   "end": 368,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 1,
+   "title": "Антропотопонимы (патронимические и мемориальные топонимы)",
+   "start": 369,
+   "end": 379,
+   "section": null,
+   "titleBlock": false
+  },
+  {
+   "ticket": 18,
+   "n": 2,
+   "title": "Что такое стандартизация и зачем она нужна?",
+   "start": 380,
+   "end": 396,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 18,
+   "n": 3,
+   "title": "Общие черты топонимии Южной и Юго-Восточной Азии",
+   "start": 397,
+   "end": 405,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 1,
+   "title": "Этнотопонимы.",
+   "start": 407,
+   "end": 418,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 2,
+   "title": "Урбанонимы как класс топонимов",
+   "start": 419,
+   "end": 432,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 19,
+   "n": 3,
+   "title": "Особенности топонимии Литвы",
+   "start": 433,
+   "end": 442,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 1,
+   "title": "Топонимия в исторических, историко-географических и этнографических исследованиях",
+   "start": 444,
+   "end": 448,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 2,
+   "title": "Особенности топонимической системы Средней Азии и Казахстана",
+   "start": 449,
+   "end": 464,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 20,
+   "n": 3,
+   "title": "Особенности топонимии Латвии",
+   "start": 465,
+   "end": 475,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 1,
+   "title": "Региональная топонимика: её объект и значение",
+   "start": 477,
+   "end": 489,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 2,
+   "title": "Сложности передачи топонимов между разными языковыми системами",
+   "start": 490,
+   "end": 500,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 21,
+   "n": 3,
+   "title": "Топонимия стран Северной Европы",
+   "start": 501,
+   "end": 513,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 1,
+   "title": "Формы передачи иноязычных топонимов: транслитерация, экзонимы, переводные формы",
+   "start": 515,
+   "end": 520,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 2,
+   "title": "Проблемы национальной и местной этнотерминологии при стандартизации",
+   "start": 521,
+   "end": 529,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 22,
+   "n": 3,
+   "title": "Топонимия Британских островов",
+   "start": 530,
+   "end": 539,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 1,
+   "title": "Источники древнейших топонимических пластов",
+   "start": 541,
+   "end": 547,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 2,
+   "title": "Топонимия Скандинавии",
+   "start": 548,
+   "end": 560,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 23,
+   "n": 3,
+   "title": "Топонимия Франции и её исторические слои",
+   "start": 561,
+   "end": 576,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 1,
+   "title": "Факторы формирования топонимических систем регионов мира",
+   "start": 578,
+   "end": 586,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 2,
+   "title": "Роль лингвистических аспектов в стандартизации географических названий",
+   "start": 587,
+   "end": 596,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 24,
+   "n": 3,
+   "title": "Топонимия Апеннинского полуострова",
+   "start": 597,
+   "end": 610,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 1,
+   "title": "Географические названия как носители историко-культурной информации",
+   "start": 612,
+   "end": 622,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 2,
+   "title": "Топонимия Исландии",
+   "start": 623,
+   "end": 633,
+   "section": null,
+   "titleBlock": true
+  },
+  {
+   "ticket": 25,
+   "n": 3,
+   "title": "Топонимия Пиренейского полуострова",
+   "start": 634,
+   "end": 652,
+   "section": null,
+   "titleBlock": true
+  }
+ ],
+ "notes": [
+  "Ticket markers (Билет № N) missing for tickets 8, 10, 11, 14, 15, 16, 17, 18; tickets inferred from the 1-2-3 sequence and content (ticket 8 starts at block 115, 10 at 150, 11 at 181, 14 at 250, 15 at 272, 16 at 292, 17 at 332, 18 at 369).",
+  "Tickets 16-18 have no numbered-list question titles; question starts are Header H1 blocks (16: 292, 324, 328; 17: 332 (OL), 359, 365; 18: 369, 380, 397) judged by meaning.",
+  "Ticket 17 q3 title block 365 is 'Топонимы-мигранты Австралии Готовый ответ на экзамене:' (title with stray phrase); title normalized.",
+  "Ticket 18 q1 (blocks 369-379, patronymic/memorial toponyms, antroponymic) has no own title block; title is reconstructed (titleBlock false); block 369 is only a sub-heading and stays in the answer.",
+  "Ticket 18 q3 title block 397 is a header '3. Общие черты топонимии Южной и Юго-Восточной Азии Готовый ответ н...' with the answer text; title normalized.",
+  "Tickets 20-25 use plain paragraphs ('Билет № N', '1. title') instead of block quotes/lists; questions identified by paragraph numbering 1/2/3.",
+  "Ticket 25 q3 (Топонимия Пиренейского полуострова) ends the document at block 652 mid-list (item 6 of the answer) - likely truncated.",
+  "Stray service artifacts left inside answers (cannot be carved out of contiguous ranges): block 384 'unstats.un.org+2' (ticket 18 q2), block 424 'Тезисы лекции.pdf' (ticket 19 q2).",
+  "Block 303 in ticket 16 q1 refers to 'билет № 14' (cross-reference in answer, kept).",
+  "Blocks 125, 129-130, 183, 202, 206, 211 are image-only paragraphs, kept inside the preceding answers.",
+  "Internal numbered lists with start=1/2/5 and H1/H2 headings inside answers (tickets 7-18) are not questions."
+ ],
+ "stats": {
+  "tickets": 25,
+  "questions": 75
+ }
+}

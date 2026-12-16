@@ -1,0 +1,40 @@
+{
+ "_comment": "Images stored in the .docx package but not placed in the document text (orphan relationships). Attached to the matching question by their own titles.",
+ "toponymics": {"items": [
+  {"file": "image4.png", "qid": "t1-q1", "caption": "Топонимика на стыке наук"},
+  {"file": "image5.png", "qid": "t3-q1", "caption": "Этапы исследования названий"},
+  {"file": "image7.png", "qid": "t4-q1", "caption": "Пространственная номинация"},
+  {"file": "image8.png", "qid": "t5-q1", "caption": "Классы топонимов"},
+  {"file": "image9.png", "qid": "t5-q2", "caption": "Разные направления изменения имени"},
+  {"file": "image15.png", "qid": "t7-q3", "caption": "Карта: Северная Америка"},
+  {"file": "image16.png", "qid": "t8-q3", "caption": "Карта: Южная Америка"},
+  {"file": "image17.png", "qid": "t9-q2", "caption": "Карта: Австралия"},
+  {"file": "image18.png", "qid": "t9-q3", "caption": "Карта: Сибирь и Дальний Восток"},
+  {"file": "image19.png", "qid": "t10-q2", "caption": "Карта: Океания"},
+  {"file": "image20.png", "qid": "t10-q3", "caption": "Карта: Казахстан"},
+  {"file": "image21.png", "qid": "t11-q2", "caption": "Карта: Антарктида"},
+  {"file": "image22.png", "qid": "t12-q3", "caption": "Карта: Египет"},
+  {"file": "image23.png", "qid": "t13-q3", "caption": "Карта: США (основная территория)"},
+  {"file": "image24.png", "qid": "t14-q3", "caption": "Карта: Польша"},
+  {"file": "image25.png", "qid": "t15-q2", "caption": "Карта: Вест-Индия"},
+  {"file": "image26.png", "qid": "t16-q3", "caption": "Карта: Канада"},
+  {"file": "image27.png", "qid": "t18-q3", "caption": "Карта: Южная и Юго-Восточная Азия"},
+  {"file": "image28.png", "qid": "t19-q3", "caption": "Карта: Литва и Латвия"},
+  {"file": "image28.png", "qid": "t20-q3", "caption": "Карта: Литва и Латвия"},
+  {"file": "image29.png", "qid": "t20-q2", "caption": "Карта: Средняя Азия и Казахстан"},
+  {"file": "image30.png", "qid": "t21-q3", "caption": "Карта: Северная Европа и Скандинавия"},
+  {"file": "image30.png", "qid": "t23-q2", "caption": "Карта: Северная Европа и Скандинавия"},
+  {"file": "image31.png", "qid": "t22-q3", "caption": "Карта: Британские острова"},
+  {"file": "image32.png", "qid": "t23-q3", "caption": "Карта: Франция"},
+  {"file": "image33.png", "qid": "t24-q3", "caption": "Карта: Апеннинский полуостров"},
+  {"file": "image34.png", "qid": "t25-q2", "caption": "Карта: Исландия"},
+  {"file": "image35.png", "qid": "t25-q3", "caption": "Карта: Пиренейский полуостров"}
+ ]},
+ "geoecology": {"items": [
+  {"file": "image4.png", "qid": "q39", "caption": "Контроль загрязнения почв"},
+  {"file": "image5.png", "qid": "q42", "caption": "Учебный расчёт массы сброса"},
+  {"file": "image6.png", "qid": "q45", "caption": "Оценка выбросов парниковых газов"},
+  {"file": "image7.png", "qid": "q46", "caption": "Иерархия обращения с отходами"},
+  {"file": "image8.png", "qid": "q53", "caption": "Токсикологические основы"}
+ ]}
+}

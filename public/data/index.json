@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "disciplines": [
+  {
+   "id": "toponymics",
+   "title": "Основы топонимики",
+   "short": "Топонимика",
+   "icon": "signpost",
+   "color": "#d97706",
+   "description": "Происхождение, развитие и классификация географических названий",
+   "structure": "tickets",
+   "tickets": 25,
+   "questions": 75,
+   "images": 35,
+   "tables": 31,
+   "cards": 409,
+   "tests": 452,
+   "studyCovered": 75,
+   "factChecks": 0,
+   "formulas": 0,
+   "testTypes": {
+    "single": 144,
+    "multiple": 71,
+    "truefalse": 150,
+    "matching": 71,
+    "short": 16
+   }
+  },
+  {
+   "id": "geoecology",
+   "title": "Геоэкологическое нормирование и экспертиза",
+   "short": "Геоэкология",
+   "icon": "leaf",
+   "color": "#059669",
+   "description": "Экологические нормативы, ПДК, ОВОС и экологическая экспертиза",
+   "structure": "list",
+   "tickets": 0,
+   "questions": 75,
+   "images": 11,
+   "tables": 12,
+   "cards": 312,
+   "tests": 378,
+   "studyCovered": 75,
+   "factChecks": 0,
+   "formulas": 27,
+   "testTypes": {
+    "single": 87,
+    "truefalse": 145,
+    "multiple": 64,
+    "short": 33,
+    "matching": 49
+   }
+  },
+  {
+   "id": "tourism",
+   "title": "География туризма",
+   "short": "Туризм",
+   "icon": "plane",
+   "color": "#0284c7",
+   "description": "Туристские потоки, ресурсы и регионы мирового туризма",
+   "structure": "list",
+   "tickets": 0,
+   "questions": 75,
+   "images": 13,
+   "tables": 14,
+   "cards": 352,
+   "tests": 447,
+   "studyCovered": 75,
+   "factChecks": 2,
+   "formulas": 2,
+   "testTypes": {
+    "single": 104,
+    "multiple": 75,
+    "truefalse": 149,
+    "matching": 67,
+    "short": 52
+   }
+  },
+  {
+   "id": "population",
+   "title": "География населения с основами демографии",
+   "short": "Население",
+   "icon": "users",
+   "color": "#7c3aed",
+   "description": "Воспроизводство, миграции, расселение и структура населения",
+   "structure": "tickets",
+   "tickets": 25,
+   "questions": 75,
+   "images": 19,
+   "tables": 7,
+   "cards": 334,
+   "tests": 454,
+   "studyCovered": 75,
+   "factChecks": 2,
+   "formulas": 46,
+   "testTypes": {
+    "single": 119,
+    "multiple": 67,
+    "truefalse": 150,
+    "matching": 57,
+    "short": 61
+   }
+  },
+  {
+   "id": "remote-sensing",
+   "title": "Дистанционное зондирование Земли",
+   "short": "ДЗЗ",
+   "icon": "satellite",
+   "color": "#db2777",
+   "description": "Съёмочные системы, спектральные индексы и дешифрирование снимков",
+   "structure": "tickets",
+   "tickets": 25,
+   "questions": 75,
+   "images": 8,
+   "tables": 24,
+   "cards": 362,
+   "tests": 438,
+   "studyCovered": 75,
+   "factChecks": 0,
+   "formulas": 30,
+   "testTypes": {
+    "single": 123,
+    "multiple": 73,
+    "truefalse": 137,
+    "matching": 57,
+    "short": 48
+   }
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "remote-sensing",
+ "structure": "tickets",
+ "tickets": 25,
+ "questions": 75,
+ "source_blocks": 759,
+ "source_image_refs": 13,
+ "source_table_refs": 24,
+ "excluded_image_refs": 0,
+ "excluded_table_refs": 0,
+ "output_images": 8,
+ "output_unique_image_files": 8,
+ "output_tables": 24,
+ "dropped_placeholder_images": 0,
+ "withheld_third_party_images": 5,
+ "missing_images": [],
+ "demoted_long_headings": 0,
+ "dropped_artifact_lines": [],
+ "citation_pill_lines": [],
+ "title_leadins_stripped": 0,
+ "title_block_false": 0,
+ "excluded_ranges": [
+  {
+   "from": 0,
+   "to": 0,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 1"
+  },
+  {
+   "from": 44,
+   "to": 44,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 2"
+  },
+  {
+   "from": 80,
+   "to": 80,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 3"
+  },
+  {
+   "from": 113,
+   "to": 113,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 4"
+  },
+  {
+   "from": 149,
+   "to": 149,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 5"
+  },
+  {
+   "from": 175,
+   "to": 175,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 6"
+  },
+  {
+   "from": 210,
+   "to": 210,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 7"
+  },
+  {
+   "from": 244,
+   "to": 244,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 8"
+  },
+  {
+   "from": 277,
+   "to": 277,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 9"
+  },
+  {
+   "from": 311,
+   "to": 311,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 10"
+  },
+  {
+   "from": 340,
+   "to": 340,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 11"
+  },
+  {
+   "from": 374,
+   "to": 374,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 12"
+  },
+  {
+   "from": 407,
+   "to": 407,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 13"
+  },
+  {
+   "from": 445,
+   "to": 445,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 14"
+  },
+  {
+   "from": 472,
+   "to": 472,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 15"
+  },
+  {
+   "from": 497,
+   "to": 497,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 16"
+  },
+  {
+   "from": 526,
+   "to": 526,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 17"
+  },
+  {
+   "from": 553,
+   "to": 553,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 18"
+  },
+  {
+   "from": 579,
+   "to": 579,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 19"
+  },
+  {
+   "from": 610,
+   "to": 610,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 20"
+  },
+  {
+   "from": 635,
+   "to": 635,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 21"
+  },
+  {
+   "from": 655,
+   "to": 655,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 22"
+  },
+  {
+   "from": 679,
+   "to": 679,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 23"
+  },
+  {
+   "from": 705,
+   "to": 705,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 24"
+  },
+  {
+   "from": 729,
+   "to": 729,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 25"
+  }
+ ],
+ "empty_answers": [],
+ "chars_total": 119674,
+ "seg_notes": [
+  "No missing ticket markers: all 25 tickets found, 3 questions each (75 total).",
+  "Tickets 1-6 have questions as real ordered-list items; tickets 7-25 have questions as plain paragraphs starting with '1. ', '2. ', '3. ' (titleBlock=true; the numeric prefix is stripped from title).",
+  "Ticket 19 Q2 (blocks 593-595) contains an internal numbered list '1. Космический сегмент / 2. Наземный сегмент / 3. Пользовательский сегмент' as plain paragraphs; kept inside the answer, not treated as questions.",
+  "Tickets 20-23 contain internal ordered lists (steps) inside answers; kept in answers.",
+  "Formulas are plain text (e.g. NDVI at block 744, NBR at block 757, PDS-like formulas); images appear as [IMG] paragraphs and some answers include 'Иллюстрация в интернете' caption/source lines (blocks 20, 32), kept.",
+  "No personal data, preamble or footer found; document starts with 'Билет № 1' and ends with answer content (last block 758)."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Изображения из исходников, права на публичное распространение которых подтвердить не удалось (сторонние фото, сканы учебника, карты издателей). В публичной сборке они заменяются пометкой; для локальной сборки с ними: python -I build_content.py --with-third-party",
+  "items": [
+    {"disc": "toponymics", "file": "image2.jpg", "sha1": "b6b930ad23", "qid": "t15-q2", "reason": "карта стороннего издателя (сайт Caribbean Compass)"},
+    {"disc": "remote-sensing", "file": "image1.jpg", "sha1": "64029e2267", "qid": "t1-q1", "reason": "схема из учебного пособия (с. 16)"},
+    {"disc": "remote-sensing", "file": "image3.jpg", "sha1": "e2109c5a23", "qid": "t6-q1", "reason": "снимок из учебного пособия (с. 22)"},
+    {"disc": "remote-sensing", "file": "image9.png", "sha1": "b430aab8e3", "qid": "t18-q1", "reason": "подборка сторонних аэрофотоснимков"},
+    {"disc": "remote-sensing", "file": "image11.png", "sha1": "7f28fda79e", "qid": "t18-q2", "reason": "подборка сторонних аэрофотоснимков"},
+    {"disc": "remote-sensing", "file": "image12.png", "sha1": "5c3a575da9", "qid": "t18-q3", "reason": "подборка сторонних аэрофотоснимков"},
+    {"disc": "population", "file": "image1.jpeg", "sha1": "f2a2b45b43", "qid": "t7-q2", "reason": "скан страницы учебника"}
+  ]
+}

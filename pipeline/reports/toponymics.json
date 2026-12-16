@@ -1,0 +1,166 @@
+{
+ "id": "toponymics",
+ "structure": "tickets",
+ "tickets": 25,
+ "questions": 75,
+ "source_blocks": 653,
+ "source_image_refs": 21,
+ "source_table_refs": 31,
+ "excluded_image_refs": 0,
+ "excluded_table_refs": 0,
+ "output_images": 35,
+ "output_unique_image_files": 33,
+ "output_tables": 31,
+ "dropped_placeholder_images": 13,
+ "withheld_third_party_images": 1,
+ "missing_images": [],
+ "demoted_long_headings": 5,
+ "dropped_artifact_lines": [
+  "лекция 10(3).pptx",
+  "Тезисы лекции.pdf"
+ ],
+ "citation_pill_lines": [
+  "Exhibitions - Library of Congress+1",
+  "unstats.un.org+1",
+  "unstats.un.org+2",
+  "Lituanistika+4"
+ ],
+ "title_leadins_stripped": 0,
+ "title_block_false": 1,
+ "excluded_ranges": [
+  {
+   "from": 0,
+   "to": 0,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 1"
+  },
+  {
+   "from": 17,
+   "to": 17,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 2"
+  },
+  {
+   "from": 32,
+   "to": 32,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 3"
+  },
+  {
+   "from": 48,
+   "to": 48,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 4"
+  },
+  {
+   "from": 61,
+   "to": 61,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 5"
+  },
+  {
+   "from": 76,
+   "to": 76,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 6"
+  },
+  {
+   "from": 92,
+   "to": 92,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 7"
+  },
+  {
+   "from": 126,
+   "to": 126,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 9"
+  },
+  {
+   "from": 203,
+   "to": 203,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 12"
+  },
+  {
+   "from": 212,
+   "to": 212,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 13"
+  },
+  {
+   "from": 406,
+   "to": 406,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 19"
+  },
+  {
+   "from": 443,
+   "to": 443,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 20"
+  },
+  {
+   "from": 476,
+   "to": 476,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 21"
+  },
+  {
+   "from": 514,
+   "to": 514,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 22"
+  },
+  {
+   "from": 540,
+   "to": 540,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 23"
+  },
+  {
+   "from": 577,
+   "to": 577,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 24"
+  },
+  {
+   "from": 611,
+   "to": 611,
+   "kind": "marker",
+   "reason": "ticket marker",
+   "text": "Билет № 25"
+  }
+ ],
+ "empty_answers": [],
+ "chars_total": 135017,
+ "seg_notes": [
+  "Ticket markers (Билет № N) missing for tickets 8, 10, 11, 14, 15, 16, 17, 18; tickets inferred from the 1-2-3 sequence and content (ticket 8 starts at block 115, 10 at 150, 11 at 181, 14 at 250, 15 at 272, 16 at 292, 17 at 332, 18 at 369).",
+  "Tickets 16-18 have no numbered-list question titles; question starts are Header H1 blocks (16: 292, 324, 328; 17: 332 (OL), 359, 365; 18: 369, 380, 397) judged by meaning.",
+  "Ticket 17 q3 title block 365 is 'Топонимы-мигранты Австралии Готовый ответ на экзамене:' (title with stray phrase); title normalized.",
+  "Ticket 18 q1 (blocks 369-379, patronymic/memorial toponyms, antroponymic) has no own title block; title is reconstructed (titleBlock false); block 369 is only a sub-heading and stays in the answer.",
+  "Ticket 18 q3 title block 397 is a header '3. Общие черты топонимии Южной и Юго-Восточной Азии Готовый ответ н...' with the answer text; title normalized.",
+  "Tickets 20-25 use plain paragraphs ('Билет № N', '1. title') instead of block quotes/lists; questions identified by paragraph numbering 1/2/3.",
+  "Ticket 25 q3 (Топонимия Пиренейского полуострова) ends the document at block 652 mid-list (item 6 of the answer) - likely truncated.",
+  "Stray service artifacts left inside answers (cannot be carved out of contiguous ranges): block 384 'unstats.un.org+2' (ticket 18 q2), block 424 'Тезисы лекции.pdf' (ticket 19 q2).",
+  "Block 303 in ticket 16 q1 refers to 'билет № 14' (cross-reference in answer, kept).",
+  "Blocks 125, 129-130, 183, 202, 206, 211 are image-only paragraphs, kept inside the preceding answers.",
+  "Internal numbered lists with start=1/2/5 and H1/H2 headings inside answers (tickets 7-18) are not questions."
+ ]
+}
