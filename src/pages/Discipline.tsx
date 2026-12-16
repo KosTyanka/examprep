@@ -15,6 +15,7 @@ const MODE_CARDS = [
   { path: '/cards', icon: 'cards', title: 'Карточки', text: 'Интервальное повторение: «не знаю», «повторить», «знаю»' },
   { path: '/test', icon: 'test', title: 'Тестирование', text: 'Пять форматов заданий, разбор ошибок и история' },
   { path: '/exam', icon: 'timer', title: 'Симуляция экзамена', text: 'Случайный билет, таймер подготовки и самооценка' },
+  { path: '/mnemonics', icon: 'sparkles', title: 'Ассоциации', text: 'Смешные и запоминающиеся подсказки к значениям топонимов', optional: true },
 ]
 
 function Overview({ meta, content }: { meta: DisciplineMeta; content: Content }) {
@@ -57,7 +58,7 @@ function Overview({ meta, content }: { meta: DisciplineMeta; content: Content })
           <section>
             <SectionTitle>Режимы обучения</SectionTitle>
             <div className="grid gap-3 sm:grid-cols-2">
-              {MODE_CARDS.map((m) => (
+              {MODE_CARDS.filter((m) => !('optional' in m) || (meta.mnemonics ?? 0) > 0).map((m) => (
                 <Link
                   key={m.path}
                   to={`/d/${meta.id}${m.path}`}

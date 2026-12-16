@@ -90,3 +90,25 @@ test('tables keep only the first row as a header; no quote blocks inside cells',
     }
   }
 })
+
+test('toponym associations are well-formed, honest-typed and unique', async ({ request }) => {
+  const idx = await (await request.get('data/index.json')).json()
+  const topo = idx.disciplines.find((d: { id: string }) => d.id === 'toponymics')
+  expect(topo.mnemonics).toBeGreaterThan(100)
+  const study = await (await request.get('data/toponymics/study.json')).json()
+  const seen = new Set<string>()
+  let n = 0
+  for (const [qid, m] of Object.entries<{ mnemonics?: { id: string; toponym: string; meaning: string; hook: string; kind: string }[]; cards: { id: string }[] }>(study)) {
+    for (const x of m.mnemonics ?? []) {
+      n++
+      expect(['true', 'sound', 'image']).toContain(x.kind)
+      expect(x.meaning.length).toBeGreaterThan(2)
+      expect(x.hook.length).toBeLessThanOrEqual(180)
+      const k = x.toponym.toLowerCase().replace(/ё/g, 'е')
+      expect(seen.has(k), `duplicate ${x.toponym} (${qid})`).toBe(false)
+      seen.add(k)
+      expect(m.cards.some((c) => c.id === x.id), `card for ${x.id}`).toBe(true)
+    }
+  }
+  expect(n).toBe(topo.mnemonics)
+})

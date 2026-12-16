@@ -12,7 +12,8 @@
   - `build_content.py` — DOCX → `public/data/<id>/content.json` (оригинальные ответы в HTML), `img/*.webp`, `search.json`, `pipeline/text/<id>/*.txt`.
   - `reconcile.py` — независимая пословная сверка опубликованного текста с исходниками.
   - `study/<id>/<qid>.json` — сгенерированные учебные материалы (конспект, термины, карточки, тесты, фактчек); схема — `validate_study.py`.
-  - `build_study.py` — сборка `study.json` и `tests.json` + `public/data/index.json`.
+  - `mnemonics/<id>/<qid>.json` — ассоциации к топонимам (сгенерированы; правила и типы true/sound/image — `MNEMONICS_GUIDE.md`, проверка — `validate_mnemonics.py`).
+  - `build_study.py` — сборка `study.json` (вместе с ассоциациями и их карточками `qid#mN`) и `tests.json` + `public/data/index.json`.
 - `src/` — приложение. Страницы в `src/pages`, общие компоненты в `src/components`, данные/состояние в `src/lib`.
 - `tests/` — Playwright e2e-тесты и скрипт скриншотов.
 

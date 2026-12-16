@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react'
-import type { StudyMaterials as SM } from '../lib/types'
+import type { Mnemonic, MnemonicKind, StudyMaterials as SM } from '../lib/types'
 import { cx, mdInline } from '../lib/utils'
 import { Icon } from './Icon'
 import { Tex } from './Tex'
@@ -92,6 +92,50 @@ function SelfCheck({ items }: { items: SM['selfCheck'] }) {
   )
 }
 
+export const KIND_LABEL: Record<MnemonicKind, { label: string; title: string; cls: string }> = {
+  true: { label: 'совпадает с происхождением', title: 'Созвучие отражает настоящее значение названия', cls: 'bg-good-soft text-good' },
+  sound: { label: 'только для запоминания', title: 'Просто созвучие — это не этимология названия', cls: 'bg-warn-soft text-warn' },
+  image: { label: 'образ', title: 'Картинка или сценка для запоминания', cls: 'bg-accent-soft text-accent' },
+}
+
+export function KindBadge({ kind }: { kind: MnemonicKind }) {
+  const k = KIND_LABEL[kind]
+  return (
+    <span title={k.title} className={cx('inline-flex rounded-full px-2 py-0.5 text-[0.7rem] font-semibold tracking-wide whitespace-nowrap', k.cls)}>
+      {k.label}
+    </span>
+  )
+}
+
+/** One association: toponym, meaning from the original answer, the hook and its honest type. */
+export function MnemonicItem({ m, hidden, onReveal }: { m: Mnemonic; hidden?: boolean; onReveal?: () => void }) {
+  return (
+    <div className="rounded-xl bg-surface-2 p-3.5">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+        <div className="min-w-0">
+          <span className="font-semibold">{m.toponym}</span>
+          {m.country !== m.toponym && <span className="ml-2 text-xs text-muted">{m.country}</span>}
+        </div>
+        {!hidden && <KindBadge kind={m.kind} />}
+      </div>
+      {hidden ? (
+        <button type="button" onClick={onReveal} className="mt-2 inline-flex h-9 items-center gap-1.5 rounded-lg border border-line bg-surface px-3 text-sm font-medium text-ink-2 hover:border-line-strong">
+          <Icon name="eye" size={15} />
+          Что означает?
+        </button>
+      ) : (
+        <>
+          <p className="mt-1 text-ink-2">{m.meaning}</p>
+          <p className="mt-2 flex gap-2 rounded-lg bg-surface px-3 py-2 text-[0.95rem]">
+            <Icon name="sparkles" size={16} className="mt-0.5 shrink-0 text-gen" />
+            <span>{m.hook}</span>
+          </p>
+        </>
+      )}
+    </div>
+  )
+}
+
 /** All generated materials for one question. */
 export function StudyMaterials({ m }: { m: SM }) {
   return (
@@ -102,6 +146,18 @@ export function StudyMaterials({ m }: { m: SM }) {
           <Md text={m.summary} />
         </p>
       </Block>
+      {m.mnemonics && m.mnemonics.length > 0 && (
+        <Block title="Ассоциации для запоминания" icon="sparkles" tone="bg-gen-soft text-gen">
+          <p className="mb-3 text-sm text-muted">
+            Значения — из оригинального ответа. Метка «только для запоминания» означает, что созвучие придумано и происхождение названия не объясняет.
+          </p>
+          <div className="space-y-2">
+            {m.mnemonics.map((x) => (
+              <MnemonicItem key={x.id} m={x} />
+            ))}
+          </div>
+        </Block>
+      )}
       <Block title="Тезисы для устного ответа" icon="list">
         <ol className="space-y-2">
           {m.keyPoints.map((k, i) => (

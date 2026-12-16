@@ -20,6 +20,7 @@ export function mdInline(s: string) {
   return escapeHtml(s)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*])\*(?!\s)([^*]+?)\*(?!\*)/g, '$1<em>$2</em>')
+    .replace(/\n/g, '<br>')
 }
 
 export function plural(n: number, one: string, few: string, many: string) {

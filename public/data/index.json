@@ -13,11 +13,12 @@
    "questions": 75,
    "images": 35,
    "tables": 31,
-   "cards": 409,
+   "cards": 614,
    "tests": 452,
    "studyCovered": 75,
    "factChecks": 0,
    "formulas": 0,
+   "mnemonics": 205,
    "testTypes": {
     "single": 144,
     "multiple": 71,
@@ -43,6 +44,7 @@
    "studyCovered": 75,
    "factChecks": 1,
    "formulas": 27,
+   "mnemonics": 0,
    "testTypes": {
     "single": 87,
     "truefalse": 145,
@@ -68,6 +70,7 @@
    "studyCovered": 75,
    "factChecks": 2,
    "formulas": 2,
+   "mnemonics": 0,
    "testTypes": {
     "single": 104,
     "multiple": 75,
@@ -93,6 +96,7 @@
    "studyCovered": 75,
    "factChecks": 2,
    "formulas": 46,
+   "mnemonics": 0,
    "testTypes": {
     "single": 119,
     "multiple": 67,
@@ -118,6 +122,7 @@
    "studyCovered": 75,
    "factChecks": 0,
    "formulas": 30,
+   "mnemonics": 0,
    "testTypes": {
     "single": 123,
     "multiple": 73,

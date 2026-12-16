@@ -18,6 +18,7 @@ const PAGES = [
   { name: 'question-formulas', url: '#/d/geoecology/q/q2' },
   { name: 'ticket', url: '#/d/toponymics/ticket/7' },
   { name: 'review', url: '#/d/tourism/review' },
+  { name: 'mnemonics', url: '#/d/toponymics/mnemonics' },
   { name: 'cards', url: '#/d/geoecology/cards', act: async (p) => { await p.getByRole('button', { name: /^Начать/ }).first().click(); await p.waitForTimeout(300) } },
   { name: 'test', url: '#/d/population/test', act: async (p) => { await p.getByRole('button', { name: /^Начать/ }).click(); await p.waitForTimeout(300) } },
   { name: 'exam', url: '#/d/toponymics/exam' },

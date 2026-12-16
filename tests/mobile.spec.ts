@@ -15,6 +15,7 @@ const PAGES = [
   './#/d/toponymics/exam',
   './#/d/geoecology/test',
   './#/d/tourism/questions',
+  './#/d/toponymics/mnemonics',
   './#/search?q=туризм',
   './#/progress',
 ]

@@ -10,7 +10,13 @@ export const MODES = [
   { path: '/cards', label: 'Карточки', icon: 'cards' },
   { path: '/test', label: 'Тесты', icon: 'test' },
   { path: '/exam', label: 'Экзамен', icon: 'timer' },
+  { path: '/mnemonics', label: 'Ассоциации', icon: 'sparkles', optional: true },
 ]
+
+/** Modes available for a discipline (optional ones only when it has that content). */
+export function modesFor(meta: DisciplineMeta) {
+  return MODES.filter((m) => !('optional' in m) || (m.path === '/mnemonics' && (meta.mnemonics ?? 0) > 0))
+}
 
 export function DiscIcon({ meta, size = 44 }: { meta: Pick<DisciplineMeta, 'icon' | 'color'>; size?: number }) {
   return (
@@ -39,7 +45,7 @@ export function DiscHeader({ meta, compact }: { meta: DisciplineMeta; compact?: 
       )}
       <nav className="-mx-4 overflow-x-auto px-4 scrollbar-none sm:mx-0 sm:px-0" aria-label="Режимы обучения">
         <div className="flex w-max gap-1.5 rounded-2xl sm:w-full sm:bg-surface-2 sm:p-1">
-          {MODES.map((m) => (
+          {modesFor(meta).map((m) => (
             <NavLink
               key={m.path}
               to={base + m.path}

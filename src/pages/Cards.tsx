@@ -11,7 +11,8 @@ import { key, useStore, type CardGrade, type CardState } from '../lib/store'
 import type { Card as CardT, Content, DisciplineMeta } from '../lib/types'
 import { cx, plural, shuffle } from '../lib/utils'
 
-type Deck = 'smart' | 'hard' | 'new' | 'fav' | 'all'
+type Deck = 'smart' | 'hard' | 'new' | 'fav' | 'all' | 'mnemo'
+const isMnemo = (id: string) => id.includes('#m')
 interface Item extends CardT {
   qid: string
   qtitle: string
@@ -26,6 +27,7 @@ function buildQueue(items: Item[], states: Record<string, CardState>, disc: stri
   if (deck === 'hard') pool = items.filter((it) => isHard(st(it)))
   if (deck === 'new') pool = items.filter((it) => !st(it))
   if (deck === 'fav') pool = items.filter((it) => favs[key(disc, it.qid)])
+  if (deck === 'mnemo') pool = items.filter((it) => isMnemo(it.id))
   if (deck === 'smart') {
     const due = shuffle(pool.filter((it) => st(it) && st(it)!.due <= now)).sort((a, b) => st(a)!.box - st(b)!.box)
     const fresh = pool.filter((it) => !st(it))
@@ -206,6 +208,8 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
     return out
   }, [study.data, content, onlyQ])
 
+  const nMnemo = useMemo(() => items.filter((it) => isMnemo(it.id)).length, [items])
+
   const stats = useMemo(() => {
     const now = Date.now()
     let fresh = 0,
@@ -313,8 +317,11 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
                       ['new', 'Только новые', `${stats.fresh} ещё не показывались`],
                       ['fav', 'Из избранных вопросов', 'вопросы со звёздочкой'],
                       ['all', 'Случайные', 'вперемешку из всех'],
+                      ['mnemo', 'Ассоциации', `${nMnemo} ${plural(nMnemo, 'топоним', 'топонима', 'топонимов')} с подсказками`],
                     ] as const
-                  ).map(([v, l, d]) => (
+                  )
+                    .filter(([v]) => v !== 'mnemo' || nMnemo > 0)
+                    .map(([v, l, d]) => (
                     <button
                       key={v}
                       type="button"

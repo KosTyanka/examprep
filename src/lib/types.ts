@@ -17,6 +17,7 @@ export interface DisciplineMeta {
   studyCovered: number
   factChecks: number
   formulas: number
+  mnemonics?: number
 }
 
 export interface Question {
@@ -60,6 +61,19 @@ export interface Card {
   back: string
 }
 
+export type MnemonicKind = 'true' | 'sound' | 'image'
+
+/** Generated memory hook for a toponym (see pipeline/MNEMONICS_GUIDE.md). */
+export interface Mnemonic {
+  id: string
+  toponym: string
+  country: string
+  part: string
+  meaning: string
+  hook: string
+  kind: MnemonicKind
+}
+
 export interface StudyMaterials {
   summary: string
   keyPoints: string[]
@@ -71,6 +85,7 @@ export interface StudyMaterials {
   cards: Card[]
   selfCheck: { q: string; a: string }[]
   factCheck?: { original: string; comment: string; sources: string[] }[]
+  mnemonics?: Mnemonic[]
 }
 
 export type StudyMap = Record<string, StudyMaterials>

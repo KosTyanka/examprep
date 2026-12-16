@@ -9,6 +9,7 @@ const Questions = lazy(() => import('./pages/Questions'))
 const QuestionPage = lazy(() => import('./pages/QuestionPage'))
 const TicketPage = lazy(() => import('./pages/TicketPage'))
 const Review = lazy(() => import('./pages/Review'))
+const Mnemonics = lazy(() => import('./pages/Mnemonics'))
 const Cards = lazy(() => import('./pages/Cards'))
 const Tests = lazy(() => import('./pages/Tests'))
 const Exam = lazy(() => import('./pages/Exam'))
@@ -41,6 +42,7 @@ const router = createHashRouter([
       { path: '/d/:disc/q/:qid', element: s(<QuestionPage />) },
       { path: '/d/:disc/ticket/:n', element: s(<TicketPage />) },
       { path: '/d/:disc/review', element: s(<Review />) },
+      { path: '/d/:disc/mnemonics', element: s(<Mnemonics />) },
       { path: '/d/:disc/cards', element: s(<Cards />) },
       { path: '/d/:disc/test', element: s(<Tests />) },
       { path: '/d/:disc/exam', element: s(<Exam />) },
