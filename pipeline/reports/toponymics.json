@@ -16,7 +16,9 @@
  "missing_images": [],
  "demoted_long_headings": 5,
  "dropped_artifact_lines": [
+  "лекция 9 продолжение(2).pptx",
   "лекция 10(3).pptx",
+  "лекция 10 продолжение(3).pptx",
   "Тезисы лекции.pdf"
  ],
  "citation_pill_lines": [
@@ -149,7 +151,7 @@
   }
  ],
  "empty_answers": [],
- "chars_total": 135017,
+ "chars_total": 134610,
  "seg_notes": [
   "Ticket markers (Билет № N) missing for tickets 8, 10, 11, 14, 15, 16, 17, 18; tickets inferred from the 1-2-3 sequence and content (ticket 8 starts at block 115, 10 at 150, 11 at 181, 14 at 250, 15 at 272, 16 at 292, 17 at 332, 18 at 369).",
   "Tickets 16-18 have no numbered-list question titles; question starts are Header H1 blocks (16: 292, 324, 328; 17: 332 (OL), 359, 365; 18: 369, 380, 397) judged by meaning.",

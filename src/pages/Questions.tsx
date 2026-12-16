@@ -107,7 +107,7 @@ function List({ meta, content }: { meta: DisciplineMeta; content: Content }) {
               className="h-11 w-full rounded-xl border border-line bg-surface pr-3 pl-9 text-[0.95rem] outline-none placeholder:text-faint focus:border-accent"
             />
           </label>
-          <div className="flex gap-2">
+          <div className="flex min-w-0 gap-2">
             <Segmented
               ariaLabel="Фильтр"
               value={filter}
@@ -122,9 +122,12 @@ function List({ meta, content }: { meta: DisciplineMeta; content: Content }) {
             <button
               type="button"
               onClick={() => setOpen(allOpen ? {} : Object.fromEntries(visible.map((q) => [q.id, true])))}
-              className="h-11 shrink-0 rounded-xl border border-line bg-surface px-3 text-sm font-medium text-ink-2 hover:border-line-strong"
+              aria-label={allOpen ? 'Свернуть все' : 'Раскрыть все'}
+              title={allOpen ? 'Свернуть все' : 'Раскрыть все'}
+              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-xl border border-line bg-surface px-3 text-sm font-medium text-ink-2 hover:border-line-strong"
             >
-              {allOpen ? 'Свернуть' : 'Раскрыть все'}
+              <Icon name={allOpen ? 'minus' : 'plus'} size={16} />
+              <span className="hidden sm:inline">{allOpen ? 'Свернуть' : 'Раскрыть все'}</span>
             </button>
           </div>
         </div>

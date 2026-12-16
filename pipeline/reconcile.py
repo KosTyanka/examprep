@@ -46,6 +46,8 @@ def main():
             for fc in root.xpath('//figure[contains(@class,"fig-extra")]'):
                 fc.getparent().remove(fc)
             # withheld third-party images: the note is ours, only the original caption (alt) counts
+            for sp in root.xpath('//span[contains(@class,"src-label")]'):
+                sp.drop_tree()  # our "Источник:" label on citation chips
             for sp in root.xpath('//span[contains(@class,"withheld")]'):
                 m = re.search(r"Подпись: «(.*)»\.$", sp.text or "")
                 if m:
@@ -53,7 +55,7 @@ def main():
                 sp.drop_tree()
             out.update(words(root.text_content()))
             for img in root.iter("img"):
-                if img.get("alt") and img.get("alt") != "Иллюстрация к вопросу":
+                if img.get("alt") and img.get("alt") != "Иллюстрация к вопросу" and img.get("data-alt") != "caption":
                     out.update(words(img.get("alt")))
         blocks = load_ast(disc)["blocks"]
         excl = collections.Counter()

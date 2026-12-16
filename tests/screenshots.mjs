@@ -1,7 +1,7 @@
 // Captures screenshots of the main pages at 360/390/768/1440 px into docs/screenshots/.
 // Usage: npm run build && npm run screenshots
 import { chromium } from '@playwright/test'
-import { spawn } from 'node:child_process'
+import { spawn, spawnSync } from 'node:child_process'
 import { existsSync, mkdirSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -47,7 +47,7 @@ async function waitServer() {
 }
 
 mkdirSync(OUT, { recursive: true })
-const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { shell: true, stdio: 'ignore' })
+const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', '--bypass-lock'], { shell: true, stdio: 'ignore' })
 try {
   await waitServer()
   const executablePath = process.env.CI ? undefined : localChromium()
@@ -78,6 +78,7 @@ try {
   }
   await browser.close()
 } finally {
+  // kill the whole process tree first (npx -> node vite), then the shell itself
+  if (process.platform === 'win32') spawnSync('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' })
   server.kill()
-  if (process.platform === 'win32') spawn('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' })
 }

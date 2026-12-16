@@ -301,9 +301,9 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
                 {source === 'range' && (
                   <div className="mt-3 flex items-center gap-2 text-sm">
                     <span>с</span>
-                    <input type="number" inputMode="numeric" min={1} max={maxN} value={from} onChange={(e) => setFrom(Math.max(1, Math.min(maxN, Number(e.target.value) || 1)))} className="h-11 w-20 rounded-xl border border-line bg-surface px-3" aria-label="С номера" />
+                    <NumberField value={from} max={maxN} onCommit={setFrom} label="С номера" />
                     <span>по</span>
-                    <input type="number" inputMode="numeric" min={1} max={maxN} value={to} onChange={(e) => setTo(Math.max(1, Math.min(maxN, Number(e.target.value) || 1)))} className="h-11 w-20 rounded-xl border border-line bg-surface px-3" aria-label="По номер" />
+                    <NumberField value={to} max={maxN} onCommit={setTo} label="По номер" />
                     <span className="text-muted">{meta.structure === 'tickets' ? 'билет' : 'вопрос'}</span>
                   </div>
                 )}
@@ -375,4 +375,33 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
 
 export default function Tests() {
   return <DiscGate title={() => 'Тестирование'}>{(meta, content) => <View meta={meta} content={content} />}</DiscGate>
+}
+
+/** Number input that lets the user type freely and clamps to 1..max only on blur / Enter. */
+function NumberField({ value, max, onCommit, label }: { value: number; max: number; onCommit: (n: number) => void; label: string }) {
+  const [text, setText] = useState(String(value))
+  useEffect(() => setText(String(value)), [value])
+  const commit = () => {
+    const n = Math.max(1, Math.min(max, Math.round(Number(text)) || value))
+    setText(String(n))
+    onCommit(n)
+  }
+  return (
+    <input
+      type="number"
+      inputMode="numeric"
+      min={1}
+      max={max}
+      value={text}
+      onChange={(e) => {
+        setText(e.target.value)
+        const n = Number(e.target.value)
+        if (e.target.value !== '' && Number.isInteger(n) && n >= 1 && n <= max) onCommit(n)
+      }}
+      onBlur={commit}
+      onKeyDown={(e) => e.key === 'Enter' && commit()}
+      className="h-11 w-20 rounded-xl border border-line bg-surface px-3"
+      aria-label={label}
+    />
+  )
 }

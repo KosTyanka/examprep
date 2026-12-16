@@ -241,6 +241,10 @@ button:disabled {
   line-height: 1.5;
   color: var(--muted);
 }
+.answer .src-cite .src-label {
+  font-weight: 600;
+  color: var(--muted);
+}
 .answer .src-cite {
   font-family: var(--font-sans);
   font-size: 0.8rem;

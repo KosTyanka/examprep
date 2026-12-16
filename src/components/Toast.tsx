@@ -41,9 +41,9 @@ export async function shareLink(path: string, title: string) {
       await navigator.share({ title, url })
       return
     }
-  } catch {
-    /* user cancelled */
-    return
+  } catch (e) {
+    if ((e as Error)?.name === 'AbortError') return // user closed the share sheet
+    /* share not allowed in this browser: fall back to the clipboard below */
   }
   try {
     await navigator.clipboard.writeText(url)

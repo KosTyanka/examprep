@@ -16,7 +16,10 @@
  "missing_images": [],
  "demoted_long_headings": 1,
  "dropped_artifact_lines": [
-  "Копировать Где:"
+  "Копировать Где:",
+  "— ЕНУ, 2026(1).docx",
+  "— ЕНУ, 2026(1).docx",
+  "— ЕНУ, 2026(1).docx"
  ],
  "citation_pill_lines": [],
  "title_leadins_stripped": 17,
@@ -234,7 +237,7 @@
   }
  ],
  "empty_answers": [],
- "chars_total": 123277,
+ "chars_total": 123088,
  "seg_notes": [
   "Structure: 25 tickets x 3 questions = 75; no tickets missing, none with a different question count.",
   "Tickets 1-5 have full header/footer blocks (protocol, developer, head, signatures, form code); block 0 merges the title page with the ticket 1 header; headers of tickets 2-6 are the two paragraphs 'По дисциплине'/'Предназначен' (blocks 36-37, 70-71, 105-106, 137-138, 172-173).",

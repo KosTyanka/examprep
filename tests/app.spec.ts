@@ -167,7 +167,7 @@ test('test mode: run 10 items, results, history and mistakes', async ({ page }) 
 
 test('exam simulation: draw ticket, prepare, reveal, self-grade', async ({ page }) => {
   await page.goto('./#/d/toponymics/exam')
-  await page.getByRole('radio', { name: '5 мин', exact: true }).click()
+  await page.getByRole('radio', { name: '5', exact: true }).click()
   await page.getByRole('button', { name: 'Вытянуть билет' }).click()
   await expect(page.getByText('Экзаменационный билет')).toBeVisible()
   await expect(page.getByText(/^\d+:\d\d$/)).toBeVisible()
@@ -243,4 +243,29 @@ test('internal links on hub pages all resolve', async ({ page }) => {
     await page.goto('./' + h)
     await expect(page.locator('main')).not.toContainText(/не найден|Что-то пошло не так/, { timeout: 8000 })
   }
+})
+
+test('range inputs in test setup accept typed numbers (clamped on blur)', async ({ page }) => {
+  await page.goto('./#/d/geoecology/test')
+  await page.getByRole('button', { name: /Диапазон вопросов/ }).click()
+  const to = page.getByLabel('По номер')
+  await to.fill('')
+  await to.pressSequentially('20')
+  await expect(to).toHaveValue('20')
+  const from = page.getByLabel('С номера')
+  await from.fill('')
+  await from.pressSequentially('15')
+  await from.blur()
+  await expect(from).toHaveValue('15')
+  await to.fill('999')
+  await to.blur()
+  await expect(to).toHaveValue('75')
+})
+
+test('search follows URL changes while on the search page', async ({ page }) => {
+  await page.goto('./#/search?q=' + encodeURIComponent('климат'))
+  await expect(page.getByText(/Найдено:/)).toBeVisible()
+  await page.goto('./#/search?q=' + encodeURIComponent('перепись населения'))
+  await expect(page.getByRole('searchbox').or(page.locator('input[type=search], main input').first())).toHaveValue('перепись населения')
+  await expect(page.locator('main mark').first()).toContainText(/перепис/i)
 })

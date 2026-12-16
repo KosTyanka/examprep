@@ -23,9 +23,23 @@ export default function Search() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  // follow external URL changes (e.g. a link to #/search?q=… while already on this page)
+  const urlQ = params.get('q') ?? ''
+  const urlD = params.get('d') ?? 'all'
+  const lastUrl = useRef({ q: urlQ, d: urlD })
+  useEffect(() => {
+    if (urlQ !== lastUrl.current.q || urlD !== lastUrl.current.d) {
+      lastUrl.current = { q: urlQ, d: urlD }
+      if (urlQ !== q.trim()) setQ(urlQ)
+      if (urlD !== disc) setDisc(urlD)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [urlQ, urlD])
+
   useEffect(() => {
     const t = setTimeout(() => {
       const query = q.trim()
+      lastUrl.current = { q: query, d: disc }
       setParams(query ? { q: query, ...(disc !== 'all' ? { d: disc } : {}) } : {}, { replace: true })
       if (query.length < 2) {
         setHits(null)

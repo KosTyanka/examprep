@@ -45,7 +45,7 @@
   }
  ],
  "empty_answers": [],
- "chars_total": 139715,
+ "chars_total": 139629,
  "seg_notes": [
   "Q1-19 are plain paragraphs, Q20-75 are ordered-list items (start=N); numbering 1..75 sequential, no gaps/duplicates.",
   "Q57-Q75 (blocks 533-570) have a one-block answer (a BlockQuote right after the title) - short/condensed answers vs earlier ones.",

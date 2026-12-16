@@ -35,7 +35,7 @@
   }
  ],
  "empty_answers": [],
- "chars_total": 117405,
+ "chars_total": 117375,
  "seg_notes": [
   "Found 75 questions numbered 1..75, matching the declared 75; no gaps or duplicates. No tickets or thematic sections.",
   "Questions 1-19 are H2 headings; 20-56 are single-item ordered lists (start=20..56); 57-75 are plain paragraphs starting with 'NN. '. Internal H1/H2 headings and nested lists are part of answers.",

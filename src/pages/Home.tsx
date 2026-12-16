@@ -31,7 +31,7 @@ function DisciplineCard({ d, i }: { d: DisciplineMeta; i: number }) {
   const cont = last ? `/d/${d.id}/q/${last}` : `/d/${d.id}/questions`
   return (
     <Card className="group relative flex flex-col overflow-hidden p-5 transition-shadow hover:shadow-pop anim-fade-up" style={{ animationDelay: `${i * 45}ms` }}>
-      <div className="pointer-events-none absolute -top-16 -right-16 h-40 w-40 rounded-full opacity-[0.07] blur-2xl transition-opacity group-hover:opacity-[0.12]" style={{ background: d.color }} />
+      <div aria-hidden="true" className="pointer-events-none absolute -top-16 -right-16 h-40 w-40 rounded-full opacity-[0.07] blur-2xl transition-opacity group-hover:opacity-[0.12]" style={{ background: d.color }} />
       <div className="flex items-start gap-3.5">
         <DiscIcon meta={d} size={48} />
         <div className="min-w-0 flex-1">

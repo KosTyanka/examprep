@@ -197,7 +197,7 @@
   }
  ],
  "empty_answers": [],
- "chars_total": 119674,
+ "chars_total": 118972,
  "seg_notes": [
   "No missing ticket markers: all 25 tickets found, 3 questions each (75 total).",
   "Tickets 1-6 have questions as real ordered-list items; tickets 7-25 have questions as plain paragraphs starting with '1. ', '2. ', '3. ' (titleBlock=true; the numeric prefix is stripped from title).",

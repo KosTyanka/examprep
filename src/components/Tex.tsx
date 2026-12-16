@@ -11,6 +11,48 @@ export function loadKatex() {
   return katexPromise
 }
 
+const TEXT_CMDS = /\\(?:text|textrm|textit|textbf|mathrm|mathit|mathbf|operatorname|mbox)\s*$/
+
+/**
+ * Cyrillic letters are not valid in KaTeX math mode (they render in a fallback font and trigger warnings).
+ * Wrap runs of Cyrillic outside \text{…}-like groups into \text{…}.
+ */
+export function wrapCyrillic(tex: string): string {
+  let out = ''
+  const stack: boolean[] = [] // per open brace: is it a text group?
+  let i = 0
+  while (i < tex.length) {
+    const c = tex[i]
+    if (c === '\\' && i + 1 < tex.length) {
+      const m = /^\\[a-zA-Z]+|^\\./.exec(tex.slice(i))!
+      out += m[0]
+      i += m[0].length
+      continue
+    }
+    if (c === '{') {
+      stack.push(TEXT_CMDS.test(out) || stack.includes(true))
+      out += c
+      i++
+      continue
+    }
+    if (c === '}') {
+      stack.pop()
+      out += c
+      i++
+      continue
+    }
+    if (/[А-Яа-яЁё]/.test(c) && !stack.includes(true)) {
+      const m = /^[А-Яа-яЁё]+(?:[ .,-]+[А-Яа-яЁё]+)*/.exec(tex.slice(i))!
+      out += `\\text{${m[0]}}`
+      i += m[0].length
+      continue
+    }
+    out += c
+    i++
+  }
+  return out
+}
+
 export function Tex({ tex, display }: { tex: string; display?: boolean }) {
   const [html, setHtml] = useState<string | null>(null)
   useEffect(() => {
@@ -18,7 +60,7 @@ export function Tex({ tex, display }: { tex: string; display?: boolean }) {
     loadKatex().then((k) => {
       if (!alive) return
       try {
-        setHtml(k.renderToString(tex, { displayMode: !!display, throwOnError: false, strict: 'ignore', output: 'htmlAndMathml' }))
+        setHtml(k.renderToString(wrapCyrillic(tex), { displayMode: !!display, throwOnError: false, strict: 'ignore', output: 'htmlAndMathml' }))
       } catch {
         setHtml(null)
       }
@@ -48,7 +90,7 @@ export async function renderMathIn(el: HTMLElement) {
       const m = /^\\([([])(.+)\\[)\]]$/s.exec(p)
       if (m) {
         const span = document.createElement('span')
-        span.innerHTML = k.renderToString(m[2], { displayMode: m[1] === '[', throwOnError: false, strict: 'ignore' })
+        span.innerHTML = k.renderToString(wrapCyrillic(m[2]), { displayMode: m[1] === '[', throwOnError: false, strict: 'ignore' })
         frag.appendChild(span)
       } else if (p) frag.appendChild(document.createTextNode(p))
     }

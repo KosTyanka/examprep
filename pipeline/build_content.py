@@ -124,6 +124,17 @@ def unwrap_lead_in(block, title, ctx):
 
 
 CITE_PILL = re.compile(r"^[\w .,«»\"'()\-–—]{2,80}\+\d{1,2}$")
+FILE_TAIL = re.compile(r"^(.*[.!?»])\s+([^.!?]{1,80}\.(?:pdf|docx?|pptx?))$", re.I)
+
+
+def plain_inlines(text):
+    """Rebuild a simple pandoc inline list (Str/Space) from plain text."""
+    out = []
+    for i, w in enumerate(text.split()):
+        if i:
+            out.append({"t": "Space"})
+        out.append({"t": "Str", "c": w})
+    return out
 UI_ARTIFACTS = {"копировать", "копировать где", "формула для копирования в word"}
 
 
@@ -153,15 +164,24 @@ def transform(blocks, ctx):
             continue
         if t in ("Para", "Plain"):
             txt = inline_text(b["c"]).strip()
-            if FILENAME_ARTIFACT.match(txt) or (re.search(r"\.(pdf|docx?|pptx?)$", txt, re.I) and len(txt) < 140 and len(txt.split()) <= 8):
+            if FILENAME_ARTIFACT.match(txt) or (re.search(r"\.(pdf|docx?|pptx?)$", txt, re.I) and len(txt) < 140 and len(txt.split()) <= 14 and not FILE_TAIL.match(txt)):
                 ctx["artifacts"].append(txt)
+                continue
+            m = FILE_TAIL.match(txt)
+            if m:
+                # a sentence followed by an attached file name (chat attachment): keep the sentence only
+                ctx["artifacts"].append(m.group(2))
+                out.append({"t": "Para", "c": plain_inlines(m.group(1))})
                 continue
             if norm(txt) in UI_ARTIFACTS:
                 ctx["artifacts"].append(txt)
                 continue
             if CITE_PILL.match(txt):
+                # chat citation chip "Name+N" ("+N" = N more sources in the chat UI): show as a source note
                 ctx["cite_pills"].append(txt)
-                out.append({"t": "Div", "c": [["", ["src-cite"], []], [b]]})
+                name = re.sub(r"\+\d{1,2}$", "", txt).strip()
+                para = {"t": "Para", "c": [{"t": "Span", "c": [["", ["src-label"], []], [{"t": "Str", "c": "Источник:"}]]}, {"t": "Space"}] + plain_inlines(name)}
+                out.append({"t": "Div", "c": [["", ["src-cite"], []], [para]]})
                 continue
         if t == "OrderedList":
             nb = copy.deepcopy(b)
@@ -216,6 +236,48 @@ def save_image(src_path, out_dir, name, cache):
     return cache[h]
 
 
+CAPTION_START = re.compile(r"^(Карта|Рис(\.|унок)|Схема|Диаграмма|График|Пример|Иллюстрация)\b", re.I)
+
+
+def nearby_caption(img):
+    """Use a caption-like paragraph right after (or before) the image's paragraph as its alt text."""
+    p = img.getparent()
+    while p is not None and p.tag not in ("p", "figure", "div"):
+        p = p.getparent()
+    if p is None:
+        return None
+    for sib in (p.getnext(), p.getprevious()):
+        if sib is not None and sib.tag == "p":
+            t = re.sub(r"\s+", " ", sib.text_content()).strip()
+            if t and len(t) < 200 and CAPTION_START.match(t):
+                return t.rstrip(".")
+    return None
+
+
+def normalize_table(tb):
+    """Some source tables mark every row as a header row and wrap cells in quotes.
+    Keep the first row as the header and move the rest into <tbody> as ordinary cells."""
+    for bq in list(tb.iter("blockquote")):
+        bq.drop_tag()
+    thead = tb.find("thead")
+    if thead is None:
+        return
+    rows = thead.findall("tr")
+    tbody = tb.find("tbody")
+    if len(rows) <= 1 or (tbody is not None and len(tbody)):
+        return
+    if tbody is None:
+        tbody = etree.SubElement(tb, "tbody")
+    for tr in rows[1:]:
+        thead.remove(tr)
+        tbody.append(tr)
+        for th in tr.findall("th"):
+            th.tag = "td"
+    # zebra classes from pandoc (odd/even) become meaningless after the move
+    for i, tr in enumerate(tbody.findall("tr")):
+        tr.set("class", "odd" if i % 2 == 0 else "even")
+
+
 def postprocess(fragment, disc, qid, media_root, img_dir, cache, stats):
     root = lhtml.fragment_fromstring(fragment, create_parent="div")
     # images
@@ -259,7 +321,10 @@ def postprocess(fragment, disc, qid, media_root, img_dir, cache, stats):
         img.set("loading", "lazy")
         img.set("decoding", "async")
         if not img.get("alt") or img.get("alt").startswith("image"):
-            img.set("alt", "Иллюстрация к вопросу")
+            cap = nearby_caption(img)
+            img.set("alt", cap or "Иллюстрация к вопросу")
+            if cap:
+                img.set("data-alt", "caption")  # alt copied from the neighbouring caption
         img.set("class", "zoomable")
         stats["images"] += 1
     # tables: wrap for horizontal scroll
@@ -274,6 +339,7 @@ def postprocess(fragment, disc, qid, media_root, img_dir, cache, stats):
         for el in tb.iter():
             if "style" in el.attrib:
                 del el.attrib["style"]
+        normalize_table(tb)
         stats["tables"] += 1
     for col in list(root.iter("colgroup")):
         col.getparent().remove(col)
@@ -290,7 +356,7 @@ def postprocess(fragment, disc, qid, media_root, img_dir, cache, stats):
         if not isinstance(el.tag, str):
             continue
         for a in list(el.attrib):
-            if a.startswith("data-") or a == "id":
+            if (a.startswith("data-") and a != "data-alt") or a == "id":
                 del el.attrib[a]
         if el.tag == "figure":
             el.set("class", "fig")
@@ -302,6 +368,8 @@ def postprocess(fragment, disc, qid, media_root, img_dir, cache, stats):
 
 def plain_text_from_html(h):
     root = lhtml.fragment_fromstring(h or "<p></p>", create_parent="div")
+    for el in root.xpath('//*[contains(@class,"src-cite") or contains(@class,"withheld")]'):
+        el.drop_tree()  # source notes and placeholders are not answer text (search, snippets)
     for br in root.iter("br"):
         br.tail = "\n" + (br.tail or "")
     parts = []

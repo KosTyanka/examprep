@@ -11,7 +11,7 @@ import { Badge, Button, Card, GeneratedLabel, OriginalLabel, Segmented } from '.
 import { useStudy } from '../lib/data'
 import { key, useStore } from '../lib/store'
 import type { Content, DisciplineMeta, Question } from '../lib/types'
-import { cx, fmtDate, fmtDuration, shuffle, uid } from '../lib/utils'
+import { cx, fmtDate, fmtDuration, plural, shuffle, uid } from '../lib/utils'
 
 type Phase = 'setup' | 'prep' | 'answer' | 'done'
 const GRADES = [
@@ -76,7 +76,7 @@ function Session({ meta, content, qs, ticket, onExit }: { meta: DisciplineMeta; 
   const header = (
     <div className="mb-5 rounded-2xl border border-line bg-surface p-5 text-center sm:p-6">
       <div className="text-xs font-semibold tracking-[0.12em] text-muted uppercase">{ticket ? 'Экзаменационный билет' : 'Тренировочный набор'}</div>
-      <div className="mt-1 text-2xl font-semibold tracking-tight">{ticket ? `№ ${ticket}` : `${qs.length} вопроса`}</div>
+      <div className="mt-1 text-2xl font-semibold tracking-tight">{ticket ? `№ ${ticket}` : `${qs.length} ${plural(qs.length, 'вопрос', 'вопроса', 'вопросов')}`}</div>
       <div className="mt-1 text-sm text-muted">по дисциплине «{meta.title}»</div>
     </div>
   )
@@ -295,7 +295,7 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
           }}
         />
       ) : (
-        <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-[1fr_320px]">
+        <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-[minmax(0,1fr)_320px] [&>*]:min-w-0">
           <Card className="p-5 sm:p-6">
             <h2 className="text-lg font-semibold">Симуляция экзамена</h2>
             <p className="mt-1 text-sm text-muted">
@@ -317,12 +317,13 @@ function View({ meta, content }: { meta: DisciplineMeta; content: Content }) {
               </label>
             )}
             <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
-              <span className="text-sm font-medium">Время на подготовку</span>
+              <span className="text-sm font-medium">Время на подготовку, мин</span>
               <Segmented
+                className="w-full sm:w-auto"
                 ariaLabel="Время подготовки"
                 value={String(settings.prepMinutes)}
                 onChange={(v) => setSettings({ prepMinutes: Number(v) })}
-                options={['5', '10', '20', '30', '45'].map((v) => ({ value: v, label: `${v} мин` }))}
+                options={['5', '10', '20', '30', '45'].map((v) => ({ value: v, label: v }))}
               />
             </div>
             <label className="mt-4 flex cursor-pointer items-center justify-between gap-3 rounded-xl bg-surface-2 p-3.5">

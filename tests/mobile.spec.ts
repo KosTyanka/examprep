@@ -12,6 +12,9 @@ const PAGES = [
   './#/d/population/cards',
   './#/d/remote-sensing/test',
   './#/d/geoecology/exam',
+  './#/d/toponymics/exam',
+  './#/d/geoecology/test',
+  './#/d/tourism/questions',
   './#/search?q=туризм',
   './#/progress',
 ]
@@ -23,6 +26,26 @@ for (const p of PAGES) {
     await page.waitForTimeout(300)
     const { sw, iw } = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }))
     expect(sw, `scrollWidth ${sw} > innerWidth ${iw}`).toBeLessThanOrEqual(iw)
+    // body has overflow-x: hidden, so also look for visible elements clipped at the right edge
+    // (ignoring content of horizontal scrollers, which is reachable by scrolling)
+    const clipped = await page.evaluate(() => {
+      const out: string[] = []
+      const inScroller = (el: Element) => {
+        for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
+          const ox = getComputedStyle(p).overflowX
+          if ((ox === 'auto' || ox === 'scroll') && p.scrollWidth > p.clientWidth) return true
+        }
+        return false
+      }
+      for (const el of document.querySelectorAll('main *, header *')) {
+        const r = el.getBoundingClientRect()
+        if (!r.width || !r.height || getComputedStyle(el).visibility === 'hidden') continue
+        if (el.closest('[aria-hidden="true"], .katex-mathml')) continue // decorative / screen-reader-only
+        if (r.right > window.innerWidth + 1 && !inScroller(el)) out.push(`${el.tagName.toLowerCase()}.${(el.className || '').toString().slice(0, 40)} right=${Math.round(r.right)}`)
+      }
+      return out.slice(0, 5)
+    })
+    expect(clipped, clipped.join('\n')).toEqual([])
   })
 }
 

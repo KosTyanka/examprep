@@ -77,3 +77,16 @@ test('third-party images with unconfirmed rights are withheld from the public bu
     expect(q.html).toContain('class="withheld"')
   }
 })
+
+test('tables keep only the first row as a header; no quote blocks inside cells', async ({ request }) => {
+  for (const disc of ['toponymics', 'geoecology', 'tourism', 'population', 'remote-sensing']) {
+    const content = await (await request.get(`data/${disc}/content.json`)).json()
+    for (const q of content.questions as { id: string; html: string }[]) {
+      for (const t of q.html.match(/<table[\s\S]*?<\/table>/g) ?? []) {
+        expect(t, `${disc}/${q.id}`).not.toMatch(/<t[dh][^>]*>\s*<blockquote/)
+        const head = t.match(/<thead>([\s\S]*?)<\/thead>/)?.[1] ?? ''
+        expect((head.match(/<tr/g) ?? []).length, `${disc}/${q.id}`).toBeLessThanOrEqual(1)
+      }
+    }
+  }
+})
